@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-11-30T07:25:43Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-11-23",
+    "end": "2026-11-30"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 433,
+    "active_repos": 102
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "📊 WEEKLY SUMMARY  \n2026-11-23 to 2026-11-30  \n\nThis week, the Plone organization saw significant activity across multiple repositories, highlighting ongoing improvements in configuration, metadata handling, and support for Python updates as well as enhancements to integration and UI components. Contributions focused on stabilizing dependencies and addressing various bugs to enhance overall system reliability.\n\n📦 plone/plone.formwidget.recurrence  \n[16 files changed, +82/-60 lines, 2 pull requests merged]  \nEnhanced configuration with `plone.meta 2.13.1` and updated dependency to `astral-sh/setup-uv 10.4.0`. This includes addressing minor issues to improve functionality.\n\n📦 plone/plone.reload  \n[22 files changed, +218/-170 lines, 1 pull request merged]  \nMoved metadata from `setup.py` to `pyproject.toml`, facilitating better package management and aligning with modern Python practices. Updates also included use of `plone.meta`.\n\n📦 plone/plone.app.event  \n[23 files changed, +111/-83 lines, 3 pull requests merged]  \nUpdated pre-commit configuration and ensured alignment with `plone.meta 2.13.1`. Bumped actions dependencies to improve CI workflow reliability.\n\n📦 plone/plone.app.multilingual  \n[20 files changed, +244/-240 lines, 1 pull request merged]  \nAligned configurations with `plone.meta 2.13.1`, enhancing multi-language support and overall settings coherence across the project.\n\n📦 plone/plone.app.testing  \n[18 files changed, +86/-58 lines, 1 pull request merged]  \nUpdated settings to include current metadata configurations, improving testing reliability and setup guidance.\n\n📦 plone/plone.app.layout  \n[14 files changed, +54/-48 lines, 1 pull request merged]  \nConfig updates now follow the `plone.meta 2.13.1` structure, improving compatibility and maintaining consistency across layouts in Plone projects.\n\n📦 plone/plone.rest  \n[22 files changed, +225/-205 lines, 1 pull request merged]  \nMoved metadata management to `pyproject.toml` from `setup.py`, facilitating easier future updates and enhancements in the API layer.\n\n📦 plone/Products.CMFPlone  \n[38 files changed, +408/-390 lines, 2 pull requests merged]  \nSignificant refactoring to integrate `pyproject.toml`, improving project setup and simplifying future maintenance. Pivotal adjustments were made to dependency handling.\n\n📦 plone/helm-charts  \n[287 files changed, +6769/-611 lines, 1 pull request merged]  \nMajor enhancements for Kubernetes support were implemented to improve deployment strategies, including adjustments for CloudNativePG and its integration with the Plone infrastructure.\n\n📦 plone/mockup  \n[160 files changed, +6027/-511 lines, 1 pull request merged]  \nIntroduced new components and refined existing ones to streamline UI behavior and improve user interaction within the Plone framework.\n\nVarious repositories also focused on technical debt reduction through deprecation updates, improved configuration practices, and testing enhancements.  \n\n**Contributors:**  \nGil Forcada Codinachs, Maurits van Rees, Érico Andrei, Ramon Navarro Bosch, Jean-Paul Ladage, Peter Mathis, Xavier, Somil Gupta, and several dependabot contributions.  \n\nAutomatically generated from 102 active repositories.  \n\n**END OF FORMAT**",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-11-30T07-25-43Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-11-30T07-25-43Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "46373202500",
+    "run_number": "245",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/46373202500",
+    "sha": "642dee4ad4ec4e5c14bdc3cc0b2bf4e7e24cb54c"
+  }
+}
