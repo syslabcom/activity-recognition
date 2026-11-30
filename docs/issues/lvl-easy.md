@@ -1,7 +1,7 @@
 ---
 title: "Plone issue list — Level: Easy"
 permalink: "/issues/lvl-easy/"
-generated_at: "2026-11-30T04:08:54Z"
+generated_at: "2026-11-30T05:08:25Z"
 organization: "plone"
 issue_count: 124
 required_labels:
@@ -10,7 +10,7 @@ required_labels:
 
 # Plone issue list — Level: Easy
 
-Generated: `2026-11-30T04:08:54Z`  
+Generated: `2026-11-30T05:08:25Z`  
 Organization: `plone`  
 Required label: `41 lvl: easy`  
 Issue count: `124`
@@ -19,13 +19,13 @@ Sorted by last updated date, newest first.
 
 | Updated | Repository | Issue | Author | Labels |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 05:07 UTC | `plone/volto` | [#8342 sitemap-index.xml served with Content-Disposition: attachment, breaking Google Search Console](https://github.com/plone/volto/issues/8342) | `alexandreIFB` | `01 type: bug`, `21 status: confirmed`, `41 lvl: easy`, `62 scope: viewer` |
 | 2026-11-28 09:03 UTC | `plone/volto` | [#8490 ArrayWidget: long values overflow the field and their remove button is unreachable (regression from #8113)](https://github.com/plone/volto/issues/8490) | `jensens` | `02 type: regression`, `21 status: confirmed`, `41 lvl: easy`, `61 scope: editor` |
 | 2026-11-12 03:48 UTC | `plone/documentation` | [#2100 Upgrade to Vale 3.18.0 to support MyST, moar new features  🎉](https://github.com/plone/documentation/issues/2100) | `stevepiercy` | `31 needs: help`, `41 lvl: easy`, `99 tag: Plone 6.x`, `dependencies`, `99 tag: good first issue`, `99 tag: hacktoberfest` |
 | 2026-11-10 16:16 UTC | `plone/helm-charts` | [#65 Slim the root README to a portal](https://github.com/plone/helm-charts/issues/65) | `ericof` | `04 type: enhancement`, `14 prio: low`, `41 lvl: easy` |
 | 2026-11-05 06:17 UTC | `plone/volto` | [#7862 Docs : Missing react page in documentation for - 'contributing to volto'](https://github.com/plone/volto/issues/7862) | `boss6825` | `41 lvl: easy`, `99 tag: docs` |
 | 2026-10-29 08:27 UTC | `plone/volto` | [#8491 siteTitleFormat.titleAndSiteTitleSeparator is ignored: ContentMetadataTags reads the wrong settings key](https://github.com/plone/volto/issues/8491) | `jensens` | `01 type: bug`, `21 status: confirmed`, `41 lvl: easy`, `62 scope: viewer` |
 | 2026-10-28 13:55 UTC | `plone/volto` | [#27 Workflow comment and include contained items](https://github.com/plone/volto/issues/27) | `robgietema` | `04 type: enhancement`, `13 prio: normal`, `41 lvl: easy`, `26 status: blocked` |
-| 2026-10-28 13:33 UTC | `plone/volto` | [#8342 sitemap-index.xml served with Content-Disposition: attachment, breaking Google Search Console](https://github.com/plone/volto/issues/8342) | `alexandreIFB` | `01 type: bug`, `21 status: confirmed`, `41 lvl: easy`, `62 scope: viewer` |
 | 2026-10-28 13:33 UTC | `plone/volto` | [#8367 /change-password renders the full form to anonymous visitors](https://github.com/plone/volto/issues/8367) | `mpalomaki` | `01 type: bug`, `21 status: confirmed`, `41 lvl: easy` |
 | 2026-10-28 13:33 UTC | `plone/volto` | [#8433 Username & password should not autocomplete on new user form](https://github.com/plone/volto/issues/8433) | `davisagli` | `01 type: bug`, `21 status: confirmed`, `41 lvl: easy`, `99 tag: UX Accessibility`, `61 scope: editor` |
 | 2026-10-28 13:33 UTC | `plone/volto` | [#8465 Fix padding of links and references menu table](https://github.com/plone/volto/issues/8465) | `TimoBroeskamp` | `01 type: bug`, `21 status: confirmed`, `41 lvl: easy`, `62 scope: viewer` |
