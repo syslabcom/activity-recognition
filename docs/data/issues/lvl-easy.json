@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "success",
-  "generated_at": "2026-11-30T14:07:37Z",
+  "generated_at": "2026-11-30T15:07:00Z",
   "organization": "plone",
   "state": "open",
   "slug": "lvl-easy",
@@ -20,8 +20,8 @@
       "repository_url": "https://api.github.com/repos/plone/volto",
       "state": "open",
       "created_at": "2026-06-16T20:09:07Z",
-      "updated_at": "2026-11-30T10:38:23Z",
-      "comments": 3,
+      "updated_at": "2026-11-30T14:44:07Z",
+      "comments": 4,
       "author": {
         "login": "alexandreIFB",
         "html_url": "https://github.com/alexandreIFB"
@@ -3853,10 +3853,10 @@
   "message": null,
   "workflow": {
     "repository": "syslabcom/activity-recognition",
-    "run_id": "46435469774",
-    "run_number": "4954",
+    "run_id": "46446527100",
+    "run_number": "4955",
     "attempt": "1",
-    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/46435469774",
-    "sha": "08f2343b80175e3c8c9bf8320ec9bd218f43aabc"
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/46446527100",
+    "sha": "ac20224a5c78d353e187f4ce55c5b64c124c4526"
   }
 }
