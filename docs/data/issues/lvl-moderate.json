@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "success",
-  "generated_at": "2026-12-01T15:09:00Z",
+  "generated_at": "2026-12-01T16:09:47Z",
   "organization": "plone",
   "state": "open",
   "slug": "lvl-moderate",
@@ -2416,10 +2416,10 @@
   "message": null,
   "workflow": {
     "repository": "syslabcom/activity-recognition",
-    "run_id": "46675608143",
-    "run_number": "4979",
+    "run_id": "46687771549",
+    "run_number": "4980",
     "attempt": "1",
-    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/46675608143",
-    "sha": "5b6be6bfab2dedfe5c6ef3f3a74e86f4dba32b7f"
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/46687771549",
+    "sha": "2c2cdaa1cc7fdd393bcc556aa2fa845d2267e3f9"
   }
 }
