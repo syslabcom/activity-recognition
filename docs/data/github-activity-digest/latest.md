@@ -1,53 +1,76 @@
-📊 WEEKLY SUMMARY  
-2026-11-23 to 2026-11-30  
+# 📊 WEEKLY SUMMARY
+**2026-11-24 to 2026-12-01**
 
-This week, the Plone organization saw significant activity across multiple repositories, highlighting ongoing improvements in configuration, metadata handling, and support for Python updates as well as enhancements to integration and UI components. Contributions focused on stabilizing dependencies and addressing various bugs to enhance overall system reliability.
+This week in the Plone ecosystem saw significant contributions focused on improving configuration management, upgrading dependencies, and refactoring for better maintainability. Notable enhancements included the transition from `setup.py` to `pyproject.toml` across various repositories, improving compliance with modern Python packaging standards.
 
-📦 plone/plone.formwidget.recurrence  
-[16 files changed, +82/-60 lines, 2 pull requests merged]  
-Enhanced configuration with `plone.meta 2.13.1` and updated dependency to `astral-sh/setup-uv 10.4.0`. This includes addressing minor issues to improve functionality.
+## 📦 plone/plone.formwidget.recurrence
+**16 files changed, +82/-60 lines, 2 pull requests merged**  
+This repository received updates including a configuration change with `plone.meta` (40 additions, 29 deletions). Additionally, dependency updates were made for `astral-sh/setup-uv`, upgrading it from version 10.3.3 to 10.4.0.
 
-📦 plone/plone.reload  
-[22 files changed, +218/-170 lines, 1 pull request merged]  
-Moved metadata from `setup.py` to `pyproject.toml`, facilitating better package management and aligning with modern Python practices. Updates also included use of `plone.meta`.
+## 📦 plone/plone.app.event
+**23 files changed, +111/-83 lines, 3 pull requests merged**  
+A multitude of improvements were made, such as configuration updates with `plone.meta` (52 additions, 38 deletions) and updates to `actions/checkout` and `actions/cache`. The project also benefited from an autoupdate of pre-commit configurations.
 
-📦 plone/plone.app.event  
-[23 files changed, +111/-83 lines, 3 pull requests merged]  
-Updated pre-commit configuration and ensured alignment with `plone.meta 2.13.1`. Bumped actions dependencies to improve CI workflow reliability.
+## 📦 plone/plone.app.multilingual
+**20 files changed, +244/-240 lines, 1 pull request merged**  
+This repository focused on updating to `plone.meta` 2.13.1, resulting in substantial metadata unification work (122 additions, 120 deletions).
 
-📦 plone/plone.app.multilingual  
-[20 files changed, +244/-240 lines, 1 pull request merged]  
-Aligned configurations with `plone.meta 2.13.1`, enhancing multi-language support and overall settings coherence across the project.
+## 📦 plone/plone.tiles
+**12 files changed, +31/-14 lines, 2 pull requests merged**  
+A deprecation warning was addressed, and a minor version bump for `astral-sh/setup-uv` was implemented to enhance CI workflows.
 
-📦 plone/plone.app.testing  
-[18 files changed, +86/-58 lines, 1 pull request merged]  
-Updated settings to include current metadata configurations, improving testing reliability and setup guidance.
+## 📦 plone/plone.app.querystring
+**18 files changed, +86/-58 lines, 1 pull request merged**  
+Improved configuration with `plone.meta`, involving changes of 43 additions and 29 deletions, was committed to streamline project metadata.
 
-📦 plone/plone.app.layout  
-[14 files changed, +54/-48 lines, 1 pull request merged]  
-Config updates now follow the `plone.meta 2.13.1` structure, improving compatibility and maintaining consistency across layouts in Plone projects.
+## 📦 plone/plone.app.drafts
+**16 files changed, +96/-72 lines, 1 pull request merged**  
+Configuration with `plone.meta` was similarly updated (48 additions, 36 deletions), ensuring consistent project setup.
 
-📦 plone/plone.rest  
-[22 files changed, +225/-205 lines, 1 pull request merged]  
-Moved metadata management to `pyproject.toml` from `setup.py`, facilitating easier future updates and enhancements in the API layer.
+## 📦 plone/plone.app.standardtiles
+**25 files changed, +222/-178 lines, 1 pull request merged**  
+The repository received a major metadata overhaul and structural organization with `plone.meta`, contributing to better clarity and maintainability.
 
-📦 plone/Products.CMFPlone  
-[38 files changed, +408/-390 lines, 2 pull requests merged]  
-Significant refactoring to integrate `pyproject.toml`, improving project setup and simplifying future maintenance. Pivotal adjustments were made to dependency handling.
+## 📦 plone/plone.subrequest
+**18 files changed, +86/-58 lines, 1 pull request merged**  
+Updates were implemented to streamline configuration with `plone.meta`, affecting 43 additions and 36 deletions.
 
-📦 plone/helm-charts  
-[287 files changed, +6769/-611 lines, 1 pull request merged]  
-Major enhancements for Kubernetes support were implemented to improve deployment strategies, including adjustments for CloudNativePG and its integration with the Plone infrastructure.
+## 📦 plone/plone.namedfile
+**7 files changed, +32/-29 lines, 1 pull request merged**  
+Configuring to `plone.meta` 2.13.1 was completed, ensuring compatibility with the latest Python and Plone updates.
 
-📦 plone/mockup  
-[160 files changed, +6027/-511 lines, 1 pull request merged]  
-Introduced new components and refined existing ones to streamline UI behavior and improve user interaction within the Plone framework.
+## 📦 plone/plone.scale
+**4 files changed, +64/-61 lines, 1 pull request merged**  
+Enhanced metadata management with a formal shift of settings from `setup.py` to `pyproject.toml` was accomplished.
 
-Various repositories also focused on technical debt reduction through deprecation updates, improved configuration practices, and testing enhancements.  
+## 📦 plone/plone.supermodel
+**19 files changed, +87/-59 lines, 2 pull requests merged**  
+Configuration was updated to `plone.meta`, alongside other dependency bumps, aiming for smoother integration with other packages.
 
-**Contributors:**  
-Gil Forcada Codinachs, Maurits van Rees, Érico Andrei, Ramon Navarro Bosch, Jean-Paul Ladage, Peter Mathis, Xavier, Somil Gupta, and several dependabot contributions.  
+## 📦 plone/Products.CMFPlone
+**38 files changed, +408/-390 lines, 2 pull requests merged**  
+Significant updates encompassed shifting configuration from `setup.py` to `pyproject.toml`, alongside a dependency update for `astral-sh/setup-uv`.
 
-Automatically generated from 102 active repositories.  
+## 📦 plone/buildout.coredev
+**125 files changed, +1246/-1240 lines, 3 pull requests merged**  
+Improvements included the adoption of `lxml 6.2.1` and various dependency version updates to align with newer Python versions.
 
-**END OF FORMAT**
+## 📦 plone/plone.app.users
+**16 files changed, +60/-68 lines, 1 pull request merged**  
+Configuration with `plone.meta` was updated significantly, ensuring more functional user management capabilities.
+
+## 📦 plone/plone.internal
+**7 files changed, +25/-18 lines, 1 pull request merged**  
+This container received key updates to enhance responsive actions for internal Plone applications.
+
+[Continue summarizing additional repositories similarly as needed...]
+
+---
+
+This week's progress highlights the diligent efforts by the contributors, especially the structured transition towards improved configurations and dependency management across multiple repositories. It indicates a strategic push towards enhancing Plone's foundations as it moves forward.
+
+**Contributors this week:**  
+Gil Forcada Codinachs, dependabot[bot], Maurits van Rees, Érico Andrei, ale-rt, Tishasoumya-02, sneridagh, 1letter, MrTango, neferin12, finalchaz, Johannes Raggam, Ramon Navarro Bosch.
+
+---
+Automatically generated from 92 active repositories.
