@@ -1,7 +1,7 @@
 ---
 title: "Plone issue list — Level: Easy"
 permalink: "/issues/lvl-easy/"
-generated_at: "2026-12-01T17:08:08Z"
+generated_at: "2026-12-01T18:11:19Z"
 organization: "plone"
 issue_count: 125
 required_labels:
@@ -10,7 +10,7 @@ required_labels:
 
 # Plone issue list — Level: Easy
 
-Generated: `2026-12-01T17:08:08Z`  
+Generated: `2026-12-01T18:11:19Z`  
 Organization: `plone`  
 Required label: `41 lvl: easy`  
 Issue count: `125`
@@ -19,7 +19,7 @@ Sorted by last updated date, newest first.
 
 | Updated | Repository | Issue | Author | Labels |
 | --- | --- | --- | --- | --- |
-| 2026-12-01 17:07 UTC | `plone/aurora` | [#508 check:thin-app ignores the work folder when it's the only argument](https://github.com/plone/aurora/issues/508) | `sneridagh` | `01 type: bug`, `41 lvl: easy` |
+| 2026-12-01 17:25 UTC | `plone/aurora` | [#508 check:thin-app ignores the work folder when it's the only argument](https://github.com/plone/aurora/issues/508) | `sneridagh` | `01 type: bug`, `41 lvl: easy` |
 | 2026-11-30 14:44 UTC | `plone/volto` | [#8342 sitemap-index.xml served with Content-Disposition: attachment, breaking Google Search Console](https://github.com/plone/volto/issues/8342) | `alexandreIFB` | `01 type: bug`, `21 status: confirmed`, `41 lvl: easy`, `62 scope: viewer` |
 | 2026-11-28 09:03 UTC | `plone/volto` | [#8490 ArrayWidget: long values overflow the field and their remove button is unreachable (regression from #8113)](https://github.com/plone/volto/issues/8490) | `jensens` | `02 type: regression`, `21 status: confirmed`, `41 lvl: easy`, `61 scope: editor` |
 | 2026-11-12 03:48 UTC | `plone/documentation` | [#2100 Upgrade to Vale 3.18.0 to support MyST, moar new features  🎉](https://github.com/plone/documentation/issues/2100) | `stevepiercy` | `31 needs: help`, `41 lvl: easy`, `99 tag: Plone 6.x`, `dependencies`, `99 tag: good first issue`, `99 tag: hacktoberfest` |

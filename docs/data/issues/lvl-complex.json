@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "success",
-  "generated_at": "2026-12-01T17:08:08Z",
+  "generated_at": "2026-12-01T18:11:19Z",
   "organization": "plone",
   "state": "open",
   "slug": "lvl-complex",
@@ -1604,10 +1604,10 @@
   "message": null,
   "workflow": {
     "repository": "syslabcom/activity-recognition",
-    "run_id": "46699520491",
-    "run_number": "4981",
+    "run_id": "46711781966",
+    "run_number": "4982",
     "attempt": "1",
-    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/46699520491",
-    "sha": "300c1683aa8f2e2d31d232c9e2d3214e4e57b21c"
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/46711781966",
+    "sha": "6ab0f418ec9297d0f190419b3f760b84f76c9f7d"
   }
 }
