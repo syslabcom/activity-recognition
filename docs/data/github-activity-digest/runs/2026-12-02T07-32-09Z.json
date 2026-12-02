@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-12-02T07:32:09Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-11-25",
+    "end": "2026-12-02"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 434,
+    "active_repos": 61
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "# 📊 WEEKLY SUMMARY\n**2026-11-25 to 2026-12-02**\n\nThis week in the Plone organization saw a variety of updates and enhancements across multiple repositories, focusing on improving integration processes, upgrading dependencies, and refining system functionalities. Significant contributions from developers like Gil Forcada Codinachs and Érico Andrei were evident, demonstrating fruitful collaborative efforts.\n\n---\n\n## 📦 plone/plone.formwidget.recurrence\n**[16 files changed, +82/-60 lines, 2 pull requests merged]**  \nThis repository saw upgrades to the configuration package, with a focused enhancement on the `plone.meta` and downtime adjustments made in dependencies like `astral-sh/setup-uv`.\n\n---\n\n## 📦 plone/plone.app.event\n**[3 files changed, +7/-7 lines, 2 pull requests merged]**  \nAutomation in configuration updates was achieved with improvements linked to `pre-commit.ci`, centering around dependency versions like `actions/checkout` incremented from 6 to 7.\n\n---\n\n## 📦 plone/plone.tiles\n**[11 files changed, +30/-13 lines, 2 pull requests merged]**  \nHere we fixed a deprecation warning and kept dependencies current, including bumps in the `astral-sh/setup-uv` version for enhanced functionality.\n\n---\n\n## 📦 plone/plone.app.standardtiles\n**[16 files changed, +181/-151 lines, 1 pull request merged]**  \nSubstantial configuration alterations were made to align with the latest `plone.meta`, updating package metadata management by transferring from `setup.py` to `pyproject.toml`.\n\n---\n\n## 📦 plone/plone.subrequest\n**[18 files changed, +86/-58 lines, 1 pull request merged]**  \nProgress in adjusting the metadata configuration was shown through upgrades to the package alignment processes, similarly following the recent changes in dependencies.\n\n---\n\n## 📦 plone/plone.supermodel\n**[19 files changed, +87/-59 lines, 2 pull requests merged]**  \nUpdates included another configuration alignment with `plone.meta`, improving dependency management and reducing potential conflicts in future integrations.\n\n---\n\n## 📦 plone/plone.indexer\n**[20 files changed, +88/-60 lines, 2 pull requests merged]**  \nAs part of ongoing enhancements, this repo received critical updates related to integration testing with the latest dependencies and continuous integration.\n\n---\n\n## 📦 plone/plone.protect\n**[4 files changed, +12/-4 lines, 0 pull requests merged]**  \nDevelopment continued forward with maintenance tasks and preparation for upcoming releases.\n\n---\n\n## 📦 plone/Products.CMFPlone\n**[38 files changed, +408/-390 lines, 2 pull requests merged]**  \nThe transition of metadata from `setup.py` to `pyproject.toml` was a major focus, positioning the repository for smoother future updates and enhanced compliance with modern tooling.\n\n---\n\n## 📦 plone/Products.CMFDiffTool\n**[12 files changed, +32/-36 lines, 1 pull request merged]**  \nConfiguration updates were similar to those across other products within the Plone ecosystem, ensuring consistent dependency management.\n\n---\n\n## 📦 plone/mockup\n**[197 files changed, +10407/-6872 lines, 0 pull requests merged]**  \nA major overhaul took place, with an extensive cleaning of design targets and enhancements to the build processes, emphasizing the need for maintainability in the future.\n\n---\n\n## 📦 plone/guillotina\n**[10 files changed, +229/-13 lines, 1 pull request merged]**  \nHighlights this week include improvements in test management, focusing on the `event_loop` fixture to ensure better reliability in async testing scenarios.\n\n---\n\n## 📦 plone/guillotina_elasticsearch\n**[18 files changed, +271/-16 lines, 2 pull requests merged]**  \nNotable fixes around reindexing and ensuring that the Elasticsearch utility operates as intended were established as part of the broader functionality improvements.\n\n---\n\n## 📦 plone/plone.locking\n**[18 files changed, +86/-60 lines, 1 pull request merged]**  \nContinuing from prior discussions, configuration focus remained on reducing metadata complexity and ensuring dependencies were aligned with current standards.\n\n---\n\n## 📦 plone/plone.api\n**[24 files changed, +110/-88 lines, 1 pull request merged]**  \nA notable enhancement included a thorough review of testing and metadata performance, preparing the route for more reliable API interactions.\n\n---\n\n## 📦 plone/jenkins.plone.org\n**[1 file changed, +27/-7 lines, 1 pull request merged]**  \nImprovements were made to test coverage and build performance alongside tuning for higher efficiency.\n\n---\n\n## 📦 plone/helm-charts\n**[273 files changed, +6671/-603 lines, 3 pull requests merged]**  \nEnhanced Kubernetes configurations were established, focusing on managing PostgreSQL clusters and ensuring streamlined operations in cloud environments.\n\n---\n\n## 📦 plone/plone.theme\n**[20 files changed, +88/-60 lines, 2 pull requests merged]**  \nAs part of the ongoing theme improvements, configurations were streamlined to improve navigation and interface responsiveness.\n\n---\n\n## 📦 plone/plone-patternslib\n**[835 files changed, +2137/-3081 lines, 0 pull requests merged]**  \nFurther adjustments made as part of codebase cleanups and adherence to new standards.\n\n---\n\n## 📦 plone/plone.staticresources\n**[1 file changed, +1/-1 lines, 1 pull request merged]**  \nFiles were adjusted to ensure current dependencies were in line with upgrades in external libraries.\n\n---\n\n## 📦 plone/plone.rfc822\n**[20 files changed, +88/-60 lines, 1 pull request merged]**  \nKey enhancements to configuration focusing on metadata conformity with recent updates were executed.\n\n---\n\n## 📦 plone/plone.release_package\n**[1 file changed, +0/-0 lines, 0 pull requests merged]**  \nMaintenance continued with configurations related to automated function checks and updates.\n\n---\n\n## 📦 plone/plone-memoize\n**[14 files changed, +86/-64 lines, 1 pull request merged]**  \nAs with other repositories, this week included fine-tuning configurations via `plone.meta` integration.\n\n---\n\n## 📦 plone/plone.dependency\n**[22 files changed, +90/-72 lines, 1 pull request merged]**  \nRefinements were made to configuration settings to ensure that updates to dependencies were appropriately handled.\n\n---\n\n## 📦 plone/volto\n**[80 files changed, +304/-362 lines, 2 pull requests merged]**  \nSignificant features were released, including the overhaul of setup methods for frontend packages, aligning with current best practices.\n\n---\n\n## 📦 plone/cookieplone\n**[272 files changed, +2912/-1431 lines, 5 pull requests merged]**  \nConsiderable work on dependency upgrades and the configuration of docker images improved the packaging process.\n\n---\n\n## 📦 plone/meta\n**[5 files changed, +6/-4 lines, 2 pull requests merged]**  \nUpdates to improve service functionalities and handling of external dependencies were executed.\n\n---\n\n## 📦 plone/plone.volto\n**[80 files changed, +304/-362 lines, 2 pull requests merged]**  \nA critical update transitioned configurations to new package management strategies, enhancing overall system performance.\n\n---\n\n## 📦 plone/Products.isurlinportal\n**[18 files changed, +84/-60 lines, 2 pull requests merged]**  \nContributions focused on metadata compliance and version management, integrating smoothly with the ongoing development efforts across other repositories.\n\n---\n\nAt a glance, the contributions by **Gil Forcada Codinachs**, **Érico Andrei**, and **Victor Fernandez de Alba** were pivotal in driving this week’s enhancements, reflecting community engagement and collaborative development within the Plone ecosystem.\n\n**Contributors:**  \nGil Forcada Codinachs, Érico Andrei, Victor Fernandez de Alba, nileshgulia1, Somil Gupta, Johannes Raggam, Peter Mathis, Ramon Navarro Bosch, T. Kim Nguyen, and more.\n\nAutomatically generated from 61 active repositories.",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-12-02T07-32-09Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-12-02T07-32-09Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "46832811491",
+    "run_number": "247",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/46832811491",
+    "sha": "7e9fbf40bb165bdeb0a75d0bf330bb0208fcb3b9"
+  }
+}
