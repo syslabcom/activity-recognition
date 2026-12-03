@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-12-03T07:31:34Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-11-26",
+    "end": "2026-12-03"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 434,
+    "active_repos": 54
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "# 📊 WEEKLY SUMMARY\n**2026-11-26 to 2026-12-03**\n\nThis week in the Plone organization saw significant contributions from members, highlighting a mix of dependency updates and configuration changes across multiple repositories. The focus on improving project infrastructure and resolving deprecation warnings indicates ongoing efforts towards modernization and stability.\n\n## 📦 plone/plone.formwidget.recurrence\n**16 files changed, +82/-60 lines, 2 pull requests merged**  \nThe repository saw contributions from **Gil Forcada Codinachs** and **dependabot[bot]**, which included the implementation of configuration with `plone.meta` 2.13.1, resulting in 40 additions and 29 deletions. Additionally, the update of dependencies by dependabot contributed a bump in `astral-sh/setup-uv` from 10.3.3 to 10.4.0.\n\n## 📦 plone/plone.app.event\n**3 files changed, +7/-7 lines, 2 pull requests merged**  \nImprovements were made via automatic pre-commit updates led by **pre-commit-ci[bot]**, enhancing the project's code quality tools.\n\n## 📦 plone/plone.tiles\n**11 files changed, +30/-13 lines, 2 pull requests merged**  \n**Maurits van Rees** addressed a deprecation warning while **Gil Forcada Codinachs** merged updates related to dependencies, including a bump of `astral-sh/setup-uv` from 10.3.3 to 10.4.0.\n\n## 📦 plone/plone.app.standardtiles\n**16 files changed, +181/-151 lines, 1 pull request merged**  \n**Gil Forcada Codinachs** implemented configuration changes with `plone.meta`, with the update enhancing compatibility with latest standards.\n\n## 📦 plone/plone.testing\n**18 files changed, +60/-48 lines, 1 pull request merged**  \nSignificant adjustments were made by **ale-rt**, including configuration with `plone.meta`.\n\n## 📦 plone/plone.supermodel\n**19 files changed, +87/-59 lines, 2 pull requests merged**  \nConfiguration updates with `plone.meta` by **Gil Forcada Codinachs** culminated in a refined project structure.\n\n## 📦 plone/plone.rfc822\n**19 files changed, +87/-59 lines, 2 pull requests merged**  \nThe repository focused on updating the configuration and improving build processes through **Gil Forcada Codinachs**'s efforts.\n\n## 📦 plone/plone.behavior\n**1 file changed, +1/-1 lines, 1 pull request merged**  \n**dependabot[bot]** streamlined dependencies again, enhancing overall project maintenance.\n\n## 📦 plone/plone.portlets\n**28 files changed, +75/-79 lines, 2 pull requests merged**  \n**ale-rt** contributed to fixing deprecation warnings, with changes reflecting deeper integration into Plone's evolving structure, alongside updates by **Gil Forcada Codinachs**.\n\n## 📦 plone/Products.CMFPlone\n**72 files changed, +522/-476 lines, 6 pull requests merged**  \nA major consolidation of dependencies and enhancements were made by contributors including **ale-rt** and **Gil Forcada Codinachs**, focusing on configuring meta data and addressing key deprecated features.\n\n## 📦 plone/buildout.coredev\n**130 files changed, +1282/-1266 lines, 4 pull requests merged**  \nContributors like **ale-rt**, **mauritsvanrees**, and **gforcada** contributed to updating `lxml` and support adjustments for newer versions of Plone, aligning diverse projects with modern standards.\n\n## 📦 plone/plone.caching\n**1 file changed, +1/-1 lines, 1 pull request merged**  \nDependency updates are led by **dependabot[bot]**, ensuring continued reliability of the caching system.\n\n## 📦 plone/plone.indexer\n**19 files changed, +87/-59 lines, 2 pull requests merged**  \nUpdates to configuration and merging of dependency bumps by **Gil Forcada Codinachs** were the highlights this week.\n\n## 📦 plone/jenkins.plone.org\n**1 file changed, +27/-7 lines, 1 pull request merged**  \n**Maurits van Rees** refined testing for Python versions, ensuring accuracy and efficiency in build processes.\n\n## 📦 plone/plone.api\n**24 files changed, +110/-88 lines, 1 pull request merged**  \n**Gil Forcada Codinachs** enhanced the API configuration with a focus on managing dependencies effectively.\n\n## 📦 plone/mockup\n**193 files changed, +11290/-7331 lines, 1 pull request merged**  \nThis substantial update was led by **MrTango** and others, focusing on improving user interactions within the mockup framework, particularly around overlay notifications and component management.\n\n## 📦 plone/plone.staticresources\n**7287 files changed, +9110/-11546 lines, 2 pull requests merged**  \nA major overhaul of resources by **petschki** sought to modernize the project and enhance its capabilities through substantial dependency and configuration updates.\n\n## 📦 plone/meta\n**5 files changed, +6/-4 lines, 2 pull requests merged**  \n**Gil Forcada Codinachs** implemented critical updates to dependencies to align with the latest project requirements.\n\n## 📦 plone/plone-client\n**15 files changed, +96/-39 lines, 2 pull requests merged**  \n**Érico Andrei** focused on upgrading dependencies and ensuring robust functionality of client interactions.\n\n## 📦 plone/aurora\n**868 files changed, +11688/-4098 lines, 4 pull requests merged**  \nMajor enhancements were made by **Victor Fernandez de Alba** and others, focusing on making `@plone/icons` more versatile and ensuring smoother user experience across all components.\n\n## 📦 plone/cookieplone-templates\n**236 files changed, +2849/-1400 lines, 6 pull requests merged**  \nImportant contributions by **Érico Andrei** addressed various issues regarding templates and integration with modern toolsets within the Plone ecosystem.\n\n## 📦 plone/container-aurora\n**16 files changed, +87/-83 lines, 2 pull requests merged**  \nFocused updates were made to the README and infrastructure configurations to enhance deployment practices surrounding the Aurora framework through **Victor Fernandez de Alba**.\n\n## Closing Notes\nThis week's developments exemplify a strong commitment to ongoing modernization and infrastructure improvements across the Plone ecosystem. The combined efforts of contributors have resulted in notable enhancements across multiple repositories, ensuring that Plone maintains its relevance and functionality.\n\n### Contributors\n- Gil Forcada Codinachs\n- dependabot[bot]\n- Maurits van Rees\n- ale-rt\n- Érico Andrei\n- Victor Fernandez de Alba\n- MrTango\n- TimoBroeskamp\n- nileshgulia1\n- sneridagh\n- petschki\n- Johannes Raggam\n- Giulia Ghisini\n- Sabrina Bongiovanni\n- upptime-bot\n\nAutomatically generated from 54 active repositories.",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-12-03T07-31-34Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-12-03T07-31-34Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "47058138288",
+    "run_number": "248",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/47058138288",
+    "sha": "10e5eb8dc84afee4c71fce7eb26b433859cf9cec"
+  }
+}
