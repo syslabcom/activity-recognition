@@ -1,7 +1,7 @@
 ---
 title: "Plone issue list — Level: Easy"
 permalink: "/issues/lvl-easy/"
-generated_at: "2026-12-03T00:24:33Z"
+generated_at: "2026-12-03T01:20:48Z"
 organization: "plone"
 issue_count: 124
 required_labels:
@@ -10,7 +10,7 @@ required_labels:
 
 # Plone issue list — Level: Easy
 
-Generated: `2026-12-03T00:24:33Z`  
+Generated: `2026-12-03T01:20:48Z`  
 Organization: `plone`  
 Required label: `41 lvl: easy`  
 Issue count: `124`
