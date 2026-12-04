@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-12-04T07:22:08Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-11-27",
+    "end": "2026-12-04"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 435,
+    "active_repos": 43
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "📊 WEEKLY SUMMARY  \n2026-11-27 to 2026-12-04  \n\nThis week in the Plone organization, significant efforts were focused on addressing deprecation warnings, enhancing documentation, and preparing for upcoming releases across multiple repositories. Notably, contributions centered around migrating projects to support new package structures and ensuring compatibility with the latest dependencies.\n\n📦 plone/plone.app.multilingual  \n[16 files changed, +20/-18 lines, 1 pull request merged]  \nAle-rt addressed some deprecated warnings, improving code quality and reducing potential issues for future integrations.\n\n📦 plone/plone.tiles  \n[8 files changed, +25/-10 lines, 1 pull request merged]  \nAle-rt fixed a deprecation warning affecting the use of PersistentDict, ensuring compliance with the latest library standards.\n\n📦 plone/plone.app.standardtiles  \n[11 files changed, +110/-88 lines, 1 pull request merged]  \nGil Forcada Codinachs configured the repository with plone.meta version 2.13.1, enhancing metadata definitions.\n\n📦 plone/plone.testing  \n[24 files changed, +122/-52 lines, 2 pull requests merged]  \nAle-rt improved the test suite by restoring the security freeze state after WSGI server teardown and refactoring configurations with plone.meta.\n\n📦 plone/plone.protect  \n[4 files changed, +12/-4 lines, 1 pull request merged]  \nMaurits van Rees updated the version for ongoing maintenance and development.\n\n📦 plone/Products.CMFPlone  \n[99 files changed, +621/-572 lines, 5 pull requests merged]  \nMultiple contributors worked on enhancing the project by updating dependencies and configurations, particularly emphasizing the need for Python 3.11 support.\n\n📦 plone/plone.memoize  \n[14 files changed, +86/-64 lines, 1 pull request merged]  \nGil Forcada Codinachs configured this project with plone.meta version 2.13.1.\n\n📦 plone/Products.MimetypesRegistry  \n[13 files changed, +32/-36 lines, 1 pull request merged]  \nGil Forcada Codinachs also improved the configuration with plone.meta, ensuring clarity in metadata handling.\n\n📦 plone/plone.api  \n[39 files changed, +218/-135 lines, 2 pull requests merged]  \nSignificant enhancements were made to the API methods, including corrections to the object moving feature to return the correct object under various circumstances.\n\n📦 plone/volto  \n[22 files changed, +354/-62 lines, 2 pull requests merged]  \nSeveral UI improvements and fixes were shipped, ensuring better user interactions and component behavior.\n\n📦 plone/demo.plone.org  \n[67 files changed, +6240/-9443 lines, 3 pull requests merged]  \nVictor Fernandez de Alba updated the frontend with new themes and features aligned with the latest Aurora updates.\n\n📦 plone/plone.releaser  \n[7 files changed, +47/-8 lines, 2 pull requests merged]  \nMaurits van Rees enhanced the changelog functionality to ensure more stable releases and better reporting.\n\n📦 plone/plone.base  \n[18 files changed, +174/-142 lines, 1 pull request merged]  \nGil Forcada Codinachs moved metadata into pyproject.toml enhancing compatibility with the latest standards.\n\n📦 plone/plone.autoinclude  \n[4 files changed, +12/-4 lines, 2 commits]  \nMaurits van Rees updated versioning and ongoing development workflow.\n\n📦 plone/repoplone  \n[56 files changed, +10186/-5 lines, 2 pull requests merged]  \nÉrico Andrei added critical features for publishing static sites to Cloudflare, addressing CI issues effectively.\n\n📦 plone/cookieplone  \n[14 files changed, +216/-44 lines, 1 pull request merged]  \nÉrico Andrei required zpretty version 5.0.0 for formatting consistency.\n\n📦 plone/xmas-theme  \n[107 files changed, +17264/-1434 lines, 1 pull request merged]  \nVictor Fernandez de Alba updated the theme to align with Aurora 1.0.0-alpha.32 and improved documentation significantly.\n\nAll contributors this week include:  \n- ale-rt (Alessandro Pisa)  \n- mauritsvanrees (Maurits van Rees)  \n- gforcada (Gil Forcada Codinachs)  \n- terapyon (Manabu TERADA)  \n- frapell (Francesco Repellino)  \n- dependabot[bot]  \n- sneridagh (Victor Fernandez de Alba)  \n- ericof (Érico Andrei)  \n- tkimnguyen (T. Kim Nguyen)  \n- giuliaghisini (Giulia Ghisini)  \n- giulio-red-turtle (Giulio Malaguti)  \n- humanaice (Matheus Santana)  \n- deodorhunter (Martina Bustacchini)  \n- Wagner3UB (Wagner Trezub)  \n- upptime-bot  \n\nAutomatically generated from 43 active repositories.",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-12-04T07-22-08Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-12-04T07-22-08Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "47288087514",
+    "run_number": "249",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/47288087514",
+    "sha": "b88778949617013ba1e7ce226a8ee38e6ece37ff"
+  }
+}
