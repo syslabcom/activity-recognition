@@ -1,33 +1,33 @@
 {
   "version": 1,
   "status": "success",
-  "generated_at": "2026-10-28T14:08:30Z",
+  "generated_at": "2026-12-05T08:07:47Z",
   "source_issue": {
     "id": 763844980,
     "number": 2061,
     "title": "Copy&Paste feature overlaps with DX Layout restrictions",
     "html_url": "https://github.com/plone/volto/issues/2061",
     "repository_full_name": "plone/volto",
-    "updated_at": "2026-10-28T13:34:02Z",
+    "updated_at": "2026-12-05T08:06:19Z",
     "labels": [
       "02 type: regression",
       "21 status: confirmed",
       "43 lvl: complex",
       "61 scope: editor"
     ],
-    "comments": 2
+    "comments": 3
   },
   "ai": {
     "provider": "openai",
     "model": "gpt-4o-mini"
   },
-  "summary_markdown": "```markdown\n## What this issue is about\nThis issue addresses a problem where the copy and paste feature allows users to bypass layout restrictions set in the editor for certain blocks. When restrictions are specified to prevent creating new blocks, users can still create them through copying and pasting.\n\n## What needs to be done\nWe need to develop a mechanism to enforce block-level restrictions specifically for the copy and paste functionality. This includes defining clear rules on how these restrictions should be applied and exposing them as an API for reuse.\n\n## Helpful background\nCurrently, there is partial support for blocking copy actions via the `cloneData` function in block configurations, but it's not sufficient to manage paste operations properly. The existing functionality does not respect layout restrictions consistently, particularly for cut actions.\n\n## Good first steps\n1. Review the current implementation of `pasteBlocks` to understand how it interacts with block configurations.\n2. Explore how `cloneData` is currently used and how to adapt it for both copying and pasting.\n3. Familiarize yourself with the restrictions system in the editor context.\n4. Consider discussing potential rules with the community for defining how the restrictions should be enforced.\n5. Testing will be crucial to ensure these changes work as intended after implementation.\n```",
+  "summary_markdown": "## What this issue is about\nThis issue addresses a problem where the Copy & Paste feature in Plone's editor allows users to bypass restrictions on creating new blocks. These restrictions are meant to limit what can be added, which can create conflicts in user experience.\n\n## What needs to be done\nWe need to create a mechanism that allows block-level control over the Copy & Paste functionality. Specifically, it should enable certain blocks to opt-out of being copied or pasted according to predefined rules that align with existing restrictions.\n\n## Helpful background\nCurrently, there is partial support for preventing blocks from being copied via the `cloneData` function in block configurations. However, this method is insufficient for more complex decision-making about block permissions. Rules for these restrictions should be well-defined and exposed as an API for reuse.\n\n## Good first steps\n1. Review the existing `pasteBlocks` function in the `BlocksToolbar.jsx` file to understand its current behavior.\n2. Investigate the `cloneData` mechanism in block configurations.\n3. Start drafting potential rules for block copying restrictions that can be reused across the platform.\n4. Look at the draft PR #8583 for further implementation insights, which already incorporates some changes related to this issue. \n\nFeel free to reach out if you have questions or want to discuss ideas!",
   "workflow": {
     "repository": "syslabcom/activity-recognition",
-    "run_id": "40702949798",
-    "run_number": "4162",
+    "run_id": "47497483848",
+    "run_number": "5068",
     "attempt": "1",
-    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/40702949798",
-    "sha": "8189e6e15b7b25516f2fe71b09231fc651219263"
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/47497483848",
+    "sha": "87b6365e727d709eaca39089add9ed5afe34da57"
   }
 }
