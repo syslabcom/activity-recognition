@@ -1,91 +1,110 @@
-📊 WEEKLY SUMMARY  
-2026-11-27 to 2026-12-04  
+# 📊 WEEKLY SUMMARY
+**2026-11-28 to 2026-12-05**
 
-This week in the Plone organization, significant efforts were focused on addressing deprecation warnings, enhancing documentation, and preparing for upcoming releases across multiple repositories. Notably, contributions centered around migrating projects to support new package structures and ensuring compatibility with the latest dependencies.
+This week, the Plone organization saw a substantial amount of activity across various repositories, with key updates and features focused on improving usability, accessibility, and overall functionality. Notably, several contributors addressed deprecation warnings, infrastructure improvements, and improvements to the accessibility of user interfaces. 
 
-📦 plone/plone.app.multilingual  
-[16 files changed, +20/-18 lines, 1 pull request merged]  
-Ale-rt addressed some deprecated warnings, improving code quality and reducing potential issues for future integrations.
+---
 
-📦 plone/plone.tiles  
-[8 files changed, +25/-10 lines, 1 pull request merged]  
-Ale-rt fixed a deprecation warning affecting the use of PersistentDict, ensuring compliance with the latest library standards.
+## 📦 plone/plone.app.multilingual
+**16 files changed, +20/-18 lines, 1 pull request merged**  
+Ale-rt delivered changes to remove some deprecation warnings, enhancing the code quality and maintainability.
 
-📦 plone/plone.app.standardtiles  
-[11 files changed, +110/-88 lines, 1 pull request merged]  
-Gil Forcada Codinachs configured the repository with plone.meta version 2.13.1, enhancing metadata definitions.
+## 📦 plone/plone.app.standardtiles
+**11 files changed, +110/-88 lines, 1 pull request merged**  
+Gil Forcada Codinachs configured the repository with `plone.meta` version 2.13.1, improving management of project dependencies and reflecting best practices in configuration standards.
 
-📦 plone/plone.testing  
-[24 files changed, +122/-52 lines, 2 pull requests merged]  
-Ale-rt improved the test suite by restoring the security freeze state after WSGI server teardown and refactoring configurations with plone.meta.
+## 📦 plone/plone.testing
+**30 files changed, +142/-59 lines, 2 pull requests merged**  
+Significant improvements included restoring the security freeze state after WSGI server teardown and configuring with `plone.meta`. These changes aim to fix issues related to security and overall testing reliability.
 
-📦 plone/plone.protect  
-[4 files changed, +12/-4 lines, 1 pull request merged]  
-Maurits van Rees updated the version for ongoing maintenance and development.
+## 📦 plone/plone.supermodel
+**18 files changed, +86/-58 lines, 1 pull request merged**  
+Gil Forcada Codinachs implemented changes to configure the repository with `plone.meta` version 2.13.1, ensuring it aligns with updated dependency management practices.
 
-📦 plone/Products.CMFPlone  
-[99 files changed, +621/-572 lines, 5 pull requests merged]  
-Multiple contributors worked on enhancing the project by updating dependencies and configurations, particularly emphasizing the need for Python 3.11 support.
+## 📦 plone/plone.portlets
+**27 files changed, +74/-78 lines, 2 pull requests merged**  
+Contributors addressed deprecation warnings and made adjustments to configurations, further aligning the project with modern development standards.
 
-📦 plone/plone.memoize  
-[14 files changed, +86/-64 lines, 1 pull request merged]  
-Gil Forcada Codinachs configured this project with plone.meta version 2.13.1.
+## 📦 plone/plone.app.discussion
+**10 files changed, +40/-14 lines, 1 pull request merged**  
+The team, including ale-rt and Maurits van Rees, worked on removing deprecation warnings, improving the module’s robustness for future updates.
 
-📦 plone/Products.MimetypesRegistry  
-[13 files changed, +32/-36 lines, 1 pull request merged]  
-Gil Forcada Codinachs also improved the configuration with plone.meta, ensuring clarity in metadata handling.
+## 📦 plone/Products.CMFPlone
+**117 files changed, +711/-593 lines, 4 pull requests merged**  
+Numerous enhancements were made, including freezing security declarations at startup and adjustments for backward compatibility. Notably, ale-rt and Maurits van Rees collaborated extensively to improve documentation and security measures.
 
-📦 plone/plone.api  
-[39 files changed, +218/-135 lines, 2 pull requests merged]  
-Significant enhancements were made to the API methods, including corrections to the object moving feature to return the correct object under various circumstances.
+## 📦 plone/plone.memoize
+**14 files changed, +86/-64 lines, 1 pull request merged**  
+Gil Forcada Codinachs configured the repository with `plone.meta`, enhancing consistency in setup and dependency management.
 
-📦 plone/volto  
-[22 files changed, +354/-62 lines, 2 pull requests merged]  
-Several UI improvements and fixes were shipped, ensuring better user interactions and component behavior.
+## 📦 plone/buildout.coredev
+**97 files changed, +975/-994 lines, 10 pull requests merged**  
+Improvements included updating build dependencies, notably utilizing Zope 6.4. Key contributors included ale-rt, who focused on removing deprecated code references and streamlining build configurations.
 
-📦 plone/demo.plone.org  
-[67 files changed, +6240/-9443 lines, 3 pull requests merged]  
-Victor Fernandez de Alba updated the frontend with new themes and features aligned with the latest Aurora updates.
+## 📦 plone/Products.MimetypesRegistry
+**17 files changed, +44/-40 lines, 1 pull request merged**  
+Gil Forcada Codinachs configured the project with `plone.meta`, ensuring up-to-date practices in dependency management.
 
-📦 plone/plone.releaser  
-[7 files changed, +47/-8 lines, 2 pull requests merged]  
-Maurits van Rees enhanced the changelog functionality to ensure more stable releases and better reporting.
+## 📦 plone/plone.api
+**44 files changed, +232/-139 lines, 2 pull requests merged**  
+This week emphasized returning the moved object from API operations correctly, alongside a configuration for `plone.meta`. Contributors ensured the ongoing relevance of the API with robust testing.
 
-📦 plone/plone.base  
-[18 files changed, +174/-142 lines, 1 pull request merged]  
-Gil Forcada Codinachs moved metadata into pyproject.toml enhancing compatibility with the latest standards.
+## 📦 plone/plone.batching
+**10 files changed, +26/-24 lines, 1 pull request merged**  
+Maurits van Rees synchronized the repository with `plone.meta`, continuing improvements in dependency management processes.
 
-📦 plone/plone.autoinclude  
-[4 files changed, +12/-4 lines, 2 commits]  
-Maurits van Rees updated versioning and ongoing development workflow.
+## 📦 plone/mockup
+**83 files changed, +6725/-6946 lines, 4 pull requests merged**  
+Markificant updates included a refactor and improvements to error handling in the development setup, moving towards a more stable and maintainable codebase.
 
-📦 plone/repoplone  
-[56 files changed, +10186/-5 lines, 2 pull requests merged]  
-Érico Andrei added critical features for publishing static sites to Cloudflare, addressing CI issues effectively.
+## 📦 plone/plone.volto
+**80 files changed, +320/-362 lines, 2 pull requests merged**  
+Key changes included updates to remove deprecation warnings and configuration enhancements for future readiness.
 
-📦 plone/cookieplone  
-[14 files changed, +216/-44 lines, 1 pull request merged]  
-Érico Andrei required zpretty version 5.0.0 for formatting consistency.
+## 📦 plone/repoplone
+**56 files changed, +10186/-5 lines, 2 pull requests merged**  
+Érico Andrei made substantial enhancements including a deploy action and improved error handling to streamline project operations.
 
-📦 plone/xmas-theme  
-[107 files changed, +17264/-1434 lines, 1 pull request merged]  
-Victor Fernandez de Alba updated the theme to align with Aurora 1.0.0-alpha.32 and improved documentation significantly.
+## 📦 plone/aurora
+**1697 files changed, +34636/-8828 lines, 4 pull requests merged**  
+A comprehensive update featuring aesthetic and functional improvements aimed at enhancing user experience across all templates.
 
-All contributors this week include:  
-- ale-rt (Alessandro Pisa)  
-- mauritsvanrees (Maurits van Rees)  
-- gforcada (Gil Forcada Codinachs)  
-- terapyon (Manabu TERADA)  
-- frapell (Francesco Repellino)  
-- dependabot[bot]  
-- sneridagh (Victor Fernandez de Alba)  
-- ericof (Érico Andrei)  
-- tkimnguyen (T. Kim Nguyen)  
-- giuliaghisini (Giulia Ghisini)  
-- giulio-red-turtle (Giulio Malaguti)  
-- humanaice (Matheus Santana)  
-- deodorhunter (Martina Bustacchini)  
-- Wagner3UB (Wagner Trezub)  
-- upptime-bot  
+## 📦 plone/demo.plone.org
+**71 files changed, +6488/-9549 lines, 4 pull requests merged**  
+Victor Fernandez de Alba concentrated on updates related to the demo site's themes and essential features, such as the inclusion of the xmas theme.
 
-Automatically generated from 43 active repositories.
+## 📦 plone/volto
+**27 files changed, +303/-54 lines, 7 pull requests merged**  
+Victor Fernandez de Alba contributed to multiple improvements, particularly regarding keyboard navigation and screen reader accessibility, ensuring a better experience for users of assistive technologies.
+
+## 📦 plone/plone.ping
+**1 files changed, +605/-595 lines, 1 pull request merged**  
+Updates to status checks for various sites were executed, ensuring the ongoing reliability of resources.
+
+## 📦 plone/plone-client
+**15 files changed, +96/-39 lines, 3 pull requests merged**  
+Significant dependency upgrades were made, focusing on ensuring compatibility and functionality across various components.
+
+## 📦 plone/plone-clipper
+**20 files changed, +90/-86 lines, 1 pull request merged**  
+Contributors worked on updates to the codebase to align with current development practices, ensuring consistency across the repository.
+
+---
+
+This week's contributions reflect a strong commitment to improving the Plone ecosystem, emphasizing collaborative efforts in enhancing security, usability, and maintainability across various projects.
+
+## Contributors
+- ale-rt (Alessandro Pisa)
+- Maurits van Rees
+- Gil Forcada Codinachs
+- Érico Andrei
+- Victor Fernandez de Alba
+- Giulia Ghisini
+- Martina Bustacchini
+- Nilesh Gulia
+- Danalvrz
+- Wagner Trezub
+
+---
+
+Automatically generated from 37 active repositories.
