@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "success",
-  "generated_at": "2026-12-07T05:08:13Z",
+  "generated_at": "2026-12-07T06:16:10Z",
   "organization": "plone",
   "state": "open",
   "slug": "lvl-easy",
@@ -66,10 +66,10 @@
       ],
       "contributor_summary": {
         "status": "available",
-        "generated_at": "2026-11-30T05:08:31Z",
-        "source_issue_updated_at": "2026-11-30T05:07:20Z",
+        "generated_at": "2026-12-07T06:16:17Z",
+        "source_issue_updated_at": "2026-11-30T14:44:07Z",
         "model": "gpt-4o-mini",
-        "summary_markdown": "```markdown\n## What this issue is about\nThis issue addresses a bug where the `sitemap-index.xml` endpoint returns a `Content-Disposition: attachment` header. This causes search engine crawlers, like Google, to misinterpret the response as a file download, rather than as XML content.\n\n## What needs to be done\nThe goal is to modify the `sitemapIndex` handler to remove the `Content-Disposition` header. The correct behavior is to serve the XML without the attachment designation or, at most, with an `inline` disposition.\n\n## Helpful background\nThe issue arises from the `sitemapIndex` handler in the code, which erroneously copies a header used for binary file downloads (.gz). The presence of this header leads to errors reported by tools like Google Search Console, affecting search engine indexing.\n\n## Good first steps\n1. Locate the `sitemapIndex` code in `packages/volto/src/express-middleware/sitemap.js` and remove the `Content-Disposition` header.\n2. Create a new test file in `src/express-middleware/sitemap.test.js` to ensure `sitemap-index.xml` is served correctly as `application/xml`.\n3. Add a bug fix entry for this issue under `news/8342.bugfix`.\n\nFeel free to ask questions if you're unsure about any part of the process. Happy coding!\n```",
+        "summary_markdown": "## What this issue is about\nThis issue addresses a bug where the `sitemap-index.xml` endpoint incorrectly serves a `Content-Disposition: attachment` header. This breaks how search engines fetch the sitemap, treating it like a downloadable file instead of inline XML content.\n\n## What needs to be done\nThe goal is to remove the `Content-Disposition` header from the `sitemapIndex` handler in `sitemap.js`. It should only return the `Content-Type: application/xml` header. Additional improvements have been suggested, including routing requests for `/sitemap.xml` to the correct handler, enhancing multilingual support, and ensuring that the app responds correctly for 404 errors.\n\n## Helpful background\nCurrently, the sitemap index returns a response that causes issues for crawlers like Google. The `Content-Disposition` is not needed for XML responses, which should simply return inline content. The issue has been confirmed in recent versions of Volto.\n\n## Good first steps\n1. Familiarize yourself with the `sitemap.js` file in the `volto/src/express-middleware` directory.\n2. Review existing comments for context and additional suggestions.\n3. Implement the removal of the `Content-Disposition` header.\n4. Consider writing tests to ensure the header is no longer included and the available routes function correctly.\n5. Join the ongoing discussion or check for any branches related to these improvements, like [`sitemap-xml-multilingual`](https://github.com/plone/volto/compare/main...sitemap-xml-multilingual).",
         "path": "data/issues/summaries/plone/volto/8342.json"
       }
     },
@@ -3820,10 +3820,10 @@
   "message": null,
   "workflow": {
     "repository": "syslabcom/activity-recognition",
-    "run_id": "47754038868",
-    "run_number": "5113",
+    "run_id": "47762427908",
+    "run_number": "5114",
     "attempt": "1",
-    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/47754038868",
-    "sha": "b35b1ee05dd45cae85d3c8d89cff9bb4f350e599"
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/47762427908",
+    "sha": "dc45165db0044a162b2531cfeeefe3b10f682eb8"
   }
 }
