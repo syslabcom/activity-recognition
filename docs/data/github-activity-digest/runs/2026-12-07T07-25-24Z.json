@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-12-07T07:25:24Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-11-30",
+    "end": "2026-12-07"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 435,
+    "active_repos": 42
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "# 📊 WEEKLY SUMMARY\n**2026-11-30 to 2026-12-07**\n\nThis week in the Plone organization saw significant contributions across numerous repositories, with enhancements, fixes, and maintenance work focusing on improving functionality, addressing deprecation warnings, and refining user experiences.\n\n## 📦 plone/plone.event\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs delivered configuration updates integrating `plone.meta`, significantly enhancing metadata handling.\n\n## 📦 plone/plone.app.multilingual\n**[16 files changed, +20/-18 lines, 1 pull request merged]**  \nAlejandro Pisa addressed several deprecation warnings, improving compatibility and reducing noise in the codebase.\n\n## 📦 plone/plone.scale\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs implemented configuration integration with `plone.meta`, aligning the scaling functionalities with updated standards.\n\n## 📦 plone/plone.schemaeditor\n**[18 files changed, +92/-64 lines, 1 pull request merged]**  \nGil Forcada Codinachs introduced configuration enhancements with `plone.meta`, improving schema handling capabilities.\n\n## 📦 plone/plone.testing\n**[30 files changed, +142/-59 lines, 2 pull requests merged]**  \nAlejandro Pisa and Maurits van Rees made crucial updates including restoring the security freeze state for tests and integrating configurations with `plone.meta`.\n\n## 📦 plone/plone.formwidget.namedfile\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs improved configuration features with `plone.meta`, streamlining the named file form widget functionalities.\n\n## 📦 plone/plone.dexterity\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs achieved integration of configuration with `plone.meta`, enhancing Dexterity's capabilities.\n\n## 📦 plone/plone.autoform\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs configured updates to incorporate `plone.meta`, optimizing auto-form handling.\n\n## 📦 plone/plone.portlets\n**[27 files changed, +74/-78 lines, 2 pull requests merged]**  \nContributors Alejandro Pisa and Gil Forcada Codinachs resolved deprecation warnings and improved portlet configurations for better performance.\n\n## 📦 plone/Products.PlonePAS\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs updated configurations with `plone.meta`, enhancing the Plone PAS functionalities.\n\n## 📦 plone/plone.session\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs aligned the session management with updated configurations, improving session handling.\n\n## 📦 plone/plone.cachepurging\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs delivered configuration improvements centered around `plone.meta`, refining cache purging operations.\n\n## 📦 plone/plone.intelligenttext\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs integrated configurations with `plone.meta`, enhancing intelligent text processing.\n\n## 📦 plone/plone.app.discussion\n**[10 files changed, +40/-14 lines, 1 pull request merged]**  \nAlejandro Pisa and Maurits van Rees focused on removing deprecation warnings and improving maintenance in the discussion module.\n\n## 📦 plone/plone.i18n\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs updated localization handling, incorporating configurations with `plone.meta`.\n\n## 📦 plone/Products.CMFPlone\n**[81 files changed, +305/-205 lines, 4 pull requests merged]**  \nContributors made significant updates across multiple aspects, including security declaration freezes and the functional layer for enhanced testing.\n\n## 📦 plone/buildout.coredev\n**[80 files changed, +603/-646 lines, 4 pull requests merged]**  \nMultiple contributors implemented integration with Zope 6.4, significantly enhancing buildout capabilities.\n\n## 📦 plone/Products.MimetypesRegistry\n**[4 files changed, +12/-4 lines, 0 pull requests merged]**  \nMaurits van Rees prepared releases and made incremental updates.\n\n## 📦 plone/plone.api\n**[20 files changed, +122/-51 lines, 1 pull request merged]**  \nContributors added features to improve the API's handling of content movement within Plone.\n\n## 📦 plone/plone.batching\n**[10 files changed, +26/-24 lines, 1 pull request merged]**  \nMaurits van Rees implemented configuration updates, aligning the batch handling with improved standards.\n\n## 📦 plone/mockup\n**[83 files changed, +6725/-6946 lines, 0 pull requests merged]**  \nContributors enhanced mockups to refine testing capabilities.\n\n## 📦 plone/plone.volto\n**[4 files changed, +20/-4 lines, 1 pull request merged]**  \nAlejandro Pisa improved the codebase by removing deprecation warnings, ensuring compliance with current standards.\n\n## 📦 plone/nick\n**[2475 files changed, +52796/-41240 lines, 1 pull request merged]**  \nContributors added multiple endpoints and functionality improvements focused on the nickname system.\n\n## 📦 plone/repoplone\n**[1354 files changed, +53991/-8319 lines, 8 pull requests merged]**  \nContributors introduced extensive enhancements, including streamlined actions and updated logic for repository handling.\n\n## 📦 plone/cookieplone-templates\n**[106 files changed, +1079/-675 lines, 1 pull request merged]**  \nBy enhancing the Aurora add-on template, contributors improved build efficiency and streamlined the development process.\n\n**Closing Remarks:** This week showcased a substantial amount of activity across the Plone ecosystem, with many contributors making impactful changes and improvements aimed at enhancing the overall performance and usability of Plone and its various components.\n\n### Contributors this week:\n- Gil Forcada Codinachs (@gforcada)\n- ale-rt (@ale-rt)\n- Maurits van Rees (@mauritsvanrees)\n- Victor Fernandez de Alba (@sneridagh)\n- Érico Andrei (@ericof)\n- Peter Mathis (@petschki)\n- Humanaice (@Humanaice)\n- Giulia Ghisini (@giuliaghisini)\n- Rob Gietema (@robgietema)\n- T. Kim Nguyen (@tkimnguyen)\n- Nilesh Gulia (@nileshgulia1)\n- Marc Timo Bröskamp (@TimoBroeskamp)\n- and more...\n\nAutomatically generated from **42 active repositories**.",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-12-07T07-25-24Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-12-07T07-25-24Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "47771200625",
+    "run_number": "252",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/47771200625",
+    "sha": "65ef842921ce124fb07a68448e5dc9bd21e0d6dd"
+  }
+}
