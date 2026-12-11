@@ -1,33 +1,33 @@
 {
   "version": 1,
   "status": "success",
-  "generated_at": "2026-12-04T20:06:57Z",
+  "generated_at": "2026-12-11T20:07:35Z",
   "source_issue": {
     "id": 6075074700,
     "number": 8490,
     "title": "ArrayWidget: long values overflow the field and their remove button is unreachable (regression from #8113)",
     "html_url": "https://github.com/plone/volto/issues/8490",
     "repository_full_name": "plone/volto",
-    "updated_at": "2026-11-28T09:03:46Z",
+    "updated_at": "2026-12-06T03:38:29Z",
     "labels": [
       "02 type: regression",
       "21 status: confirmed",
       "41 lvl: easy",
       "61 scope: editor"
     ],
-    "comments": 4
+    "comments": 5
   },
   "ai": {
     "provider": "openai",
     "model": "gpt-4o-mini"
   },
-  "summary_markdown": "## What this issue is about\nThis issue addresses a bug in the ArrayWidget used in Plone's Volto, where long values overflow the field, causing the \"remove\" button to be unreachable. Specifically, this occurs in fields like \"Creators\" and \"Contributors.\" This regression (issue #8113) prevents proper truncation of long values with ellipsis.\n\n## What needs to be done\nTo resolve this, you'll need to adjust the CSS properties of the wrapper `<div>` in the `SortableMultiValue` component by adding `min-width: 0` and possibly `max-width: '100%'`. Doing so should restore the expected behavior of truncating long values and ensuring the remove button remains visible.\n\n## Helpful background\nThe problem was introduced in version 19.0.0 of Volto and affects how the React component `MultiValue` displays its items. Understanding CSS properties, particularly related to flexbox, is essential. Familiarize yourself with the structure of `SortableMultiValue` in `packages/volto/src/components/manage/Widgets/SelectStyling.jsx`.\n\n## Good first steps\n1. Set up the Volto project on your local machine (refer to the [contribution guide](https://6.docs.plone.org/volto/contributing/testing.html)).\n2. Review the relevant code in the `SortableMultiValue` component.\n3. Implement the CSS changes and test the ArrayWidget locally.\n4. Consider running the specific tests related to `ArrayWidget` to verify your changes. If needed, setup Vitest for testing.",
+  "summary_markdown": "```markdown\n## What this issue is about\nThis issue addresses a regression in the ArrayWidget component of Plone's Volto. Long values in fields like \"Creators\" overflow the field, hiding the remove button, making it impossible to delete these values easily.\n\n## What needs to be done\nThe fix involves modifying the wrapper element in the SortableMultiValue component to include a `min-width: 0` style. This will allow long values to be truncated with an ellipsis, similar to how other fields like \"Tags\" currently behave.\n\n## Helpful background\nThis regression originated from a previous update (#8113) in the Volto code, and it affects how long text is displayed in sortable fields. To resolve this, a small change in CSS is needed. \n\nIf you’re new to Volto or the codebase, worry not! The relevant files and details on contributing are available.\n\n## Good first steps\n1. Set up Volto locally following the [contribution guidelines](https://6.docs.plone.org/volto/contributing/testing.html).\n2. Locate the `SortableMultiValue` component in `SelectStyling.jsx`.\n3. Add the necessary CSS styles and test your changes. \n4. You can run specific tests for the ArrayWidget, but check the documentation to see if a full Plone setup is needed.\n5. Open a pull request once you're ready!\n\nFeel free to ask questions during your contribution journey!\n```",
   "workflow": {
     "repository": "syslabcom/activity-recognition",
-    "run_id": "47415219169",
-    "run_number": "5056",
+    "run_id": "48865434890",
+    "run_number": "5224",
     "attempt": "1",
-    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/47415219169",
-    "sha": "91a7b40058b551a9c0ba01315cc3e0196ebc385b"
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/48865434890",
+    "sha": "69feecb4b4a75783e2e6df426367b7eaab8eb6f4"
   }
 }
