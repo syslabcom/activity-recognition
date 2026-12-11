@@ -1,7 +1,7 @@
 ---
 title: "Plone issue list — Good first issue onboarding"
 permalink: "/issues/good-first-onboarding/"
-generated_at: "2026-12-11T11:07:37Z"
+generated_at: "2026-12-11T12:10:50Z"
 organization: "plone"
 issue_count: 13
 required_labels:
@@ -10,7 +10,7 @@ required_labels:
 
 # Plone issue list — Good first issue onboarding
 
-Generated: `2026-12-11T11:07:37Z`  
+Generated: `2026-12-11T12:10:50Z`  
 Organization: `plone`  
 Required label: `99 tag: good first issue`  
 Issue count: `13`
