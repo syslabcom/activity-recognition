@@ -1,7 +1,7 @@
 ---
 title: "Plone issue list — Level: Moderate"
 permalink: "/issues/lvl-moderate/"
-generated_at: "2026-12-11T06:13:33Z"
+generated_at: "2026-12-11T07:08:45Z"
 organization: "plone"
 issue_count: 77
 required_labels:
@@ -10,7 +10,7 @@ required_labels:
 
 # Plone issue list — Level: Moderate
 
-Generated: `2026-12-11T06:13:33Z`  
+Generated: `2026-12-11T07:08:45Z`  
 Organization: `plone`  
 Required label: `42 lvl: moderate`  
 Issue count: `77`
