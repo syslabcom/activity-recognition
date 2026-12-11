@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-12-11T07:24:32Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-12-04",
+    "end": "2026-12-11"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 435,
+    "active_repos": 62
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "# 📊 WEEKLY SUMMARY  \n**2026-12-04 to 2026-12-11**\n\nThis week, the Plone open-source ecosystem saw significant contributions across multiple repositories, primarily driven by enhancements through configuration updates with `plone.meta`. There was a focus on maintaining and improving performance, alongside new feature introductions, particularly in the area of block management and user experience in the editing workflow.\n\n## 📦 plone/plone.event  \n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nGil Forcada Codinachs contributed to configuring the project with `plone.meta`, resulting in improvements in the configuration files.\n\n## 📦 plone/plone.tiles  \n**[18 files changed, +100/-72 lines, 1 pull request merged]**  \nGil Forcada Codinachs enhanced configuration settings and improved integration with `plone.meta`.\n\n## 📦 plone/plone.app.standardtiles  \n**[4 files changed, +4/-4 lines, 1 pull request merged]**  \nMaurits van Rees configured the standard tiles to align with `plone.meta`, leading to consistency across tiles.\n\n## 📦 plone/five.intid  \n**[24 files changed, +210/-170 lines, 1 pull request merged]**  \nGil Forcada Codinachs worked on configuration improvements and migrated metadata settings from `setup.py` to `pyproject.toml`.\n\n## 📦 plone/plone.namedfile  \n**[18 files changed, +135/-62 lines, 1 pull request merged]**  \nCollaborative efforts led to an enhancement in image scaling features, improving how images are handled and scaled.\n\n## 📦 plone/plone.scale  \n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nUpdates related to `plone.meta` were merged, refining scaling configurations.\n\n## 📦 plone/plone.schemaeditor  \n**[18 files changed, +92/-64 lines, 1 pull request merged]**  \nFocused contributions included enhancing schema configurations with `plone.meta`.\n\n## 📦 plone/plone.testing  \n**[17 files changed, +54/-32 lines, 1 pull request merged]**  \nImprovements were made to testing settings and configurations for upcoming releases, involving both Gil Forcada Codinachs and Maurits van Rees.\n\n## 📦 plone/plone.caching  \n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nConfiguration was updated to align with `plone.meta`, streamlining caching operations.\n\n## 📦 plone/Products.PlonePAS  \n**[19 files changed, +88/-71 lines, 1 pull request merged]**  \nGil Forcada Codinachs made significant adjustments to improve user authentication handling.\n\n## 📦 plone/Products.PlonePAS  \n**[7 files changed, +12/-4 lines, 0 pull requests merged]**  \nMinor updates and corrections were made to documentation and setup.\n\n## 📦 plone/meta  \n**[57 files changed, +977/-145 lines, 2 pull requests merged]**  \nA substantial update included a new automation workflow for managing configuration changes across repositories, initiated by Jean-Paul Ladage and Gil Forcada Codinachs.\n\n## 📦 plone/aurora  \n**[4437 files changed, +37989/-603606 lines, 48 pull requests merged]**  \nThe largest single repository contribution this week, focused on major enhancements and bug fixes aimed at improving the overall experience in Plone Aurora. Notable updates include new features in the grid and listing blocks.\n\n## 📦 plone/plone.github  \n**[7 files changed, +12/-8 lines, 0 pull requests merged]**  \nJens W. Klein updated documentation, providing clarity on workflow management.\n\n---\n\nOverall, this week showcases a coordinated effort by the Plone community to enhance functionality, improve performance, and prepare the ecosystem for future developments. The work documented will provide a solid foundation for continued improvements.\n\n### Contributors  \n- Gil Forcada Codinachs  \n- Maurits van Rees  \n- Jean-Paul Ladage  \n- Viktor Fernandez de Alba  \n- Érico Andrei  \n- Humanaice  \n- Jens W. Klein  \n\nAutomatically generated from 62 active repositories.",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-12-11T07-24-32Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-12-11T07-24-32Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "48735658979",
+    "run_number": "256",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/48735658979",
+    "sha": "9f6bb8ae978038473a43224b845cb215d0d1a5cf"
+  }
+}
