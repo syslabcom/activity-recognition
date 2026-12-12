@@ -1,75 +1,95 @@
-# 📊 WEEKLY SUMMARY  
-**2026-12-04 to 2026-12-11**
+# 📊 WEEKLY SUMMARY
+**2026-12-05 to 2026-12-12**
 
-This week, the Plone open-source ecosystem saw significant contributions across multiple repositories, primarily driven by enhancements through configuration updates with `plone.meta`. There was a focus on maintaining and improving performance, alongside new feature introductions, particularly in the area of block management and user experience in the editing workflow.
+This week, the Plone community has made notable advancements across various repositories including critical updates, maintenance work, and feature enhancements. Contributor Gil Forcada Codinachs has been particularly active, focusing on configuration updates across several projects, while Jean-Paul Ladage contributed to improvements in the image handling capabilities.
 
-## 📦 plone/plone.event  
+## 📦 plone/plone.event
 **[18 files changed, +88/-60 lines, 1 pull request merged]**  
-Gil Forcada Codinachs contributed to configuring the project with `plone.meta`, resulting in improvements in the configuration files.
+Implemented configuration updates with `plone.meta`, adding 44 new lines and deleting 30 in this repository’s settings.
 
-## 📦 plone/plone.tiles  
+## 📦 plone/plone.tiles
 **[18 files changed, +100/-72 lines, 1 pull request merged]**  
-Gil Forcada Codinachs enhanced configuration settings and improved integration with `plone.meta`.
+Continued enhancement of tile configurations by updating the integration with `plone.meta`, resulting in more consistent settings across components.
 
-## 📦 plone/plone.app.standardtiles  
+## 📦 plone/plone.app.standardtiles
 **[4 files changed, +4/-4 lines, 1 pull request merged]**  
-Maurits van Rees configured the standard tiles to align with `plone.meta`, leading to consistency across tiles.
+Minor updates to configurations aligned with `plone.meta`, ensuring consistent settings across standard tiles.
 
-## 📦 plone/five.intid  
+## 📦 plone/five.intid
 **[24 files changed, +210/-170 lines, 1 pull request merged]**  
-Gil Forcada Codinachs worked on configuration improvements and migrated metadata settings from `setup.py` to `pyproject.toml`.
+Expanded the configuration framework with `plone.meta`, enhancing the control of internal IDs and their settings.
 
-## 📦 plone/plone.namedfile  
-**[18 files changed, +135/-62 lines, 1 pull request merged]**  
-Collaborative efforts led to an enhancement in image scaling features, improving how images are handled and scaled.
+## 📦 plone/plone.namedfile
+**[18 files changed, +135/-62 lines, 2 pull requests merged]**  
+Significant updates included fixing image scaling issues to ensure that image metadata is handled more appropriately, improving the overall functionality.
 
-## 📦 plone/plone.scale  
+## 📦 plone/plone.scale
 **[18 files changed, +88/-60 lines, 1 pull request merged]**  
-Updates related to `plone.meta` were merged, refining scaling configurations.
+Configuration with `plone.meta` was added, with notable changes in file management for better scale handling.
 
-## 📦 plone/plone.schemaeditor  
+## 📦 plone/plone.schemaeditor
 **[18 files changed, +92/-64 lines, 1 pull request merged]**  
-Focused contributions included enhancing schema configurations with `plone.meta`.
+Enhanced the schema editor capabilities, integrating with `plone.meta` for improved settings management.
 
-## 📦 plone/plone.testing  
-**[17 files changed, +54/-32 lines, 1 pull request merged]**  
-Improvements were made to testing settings and configurations for upcoming releases, involving both Gil Forcada Codinachs and Maurits van Rees.
+## 📦 plone/plone.testing
+**[11 files changed, +34/-25 lines, 1 pull request merged]**  
+Focused on maintenance, including the removal of files that are no longer needed, alongside the integration of updated configurations.
 
-## 📦 plone/plone.caching  
+## 📦 plone/plone.formwidget.namedfile
 **[18 files changed, +88/-60 lines, 1 pull request merged]**  
-Configuration was updated to align with `plone.meta`, streamlining caching operations.
+Updates included configuration adjustments, resulting in streamlined functionality for named file form widgets.
 
-## 📦 plone/Products.PlonePAS  
+## 📦 plone/plone.i18n
+**[18 files changed, +88/-60 lines, 1 pull request merged]**  
+Refined language and localization handling through careful configuration updates aligned with `plone.meta`.
+
+## 📦 plone/Products.PlonePAS
 **[19 files changed, +88/-71 lines, 1 pull request merged]**  
-Gil Forcada Codinachs made significant adjustments to improve user authentication handling.
+Implemented critical integration updates to ensure better handling of the Plone authentication and authorization process.
 
-## 📦 plone/Products.PlonePAS  
-**[7 files changed, +12/-4 lines, 0 pull requests merged]**  
-Minor updates and corrections were made to documentation and setup.
+## 📦 plone/plone.releaser
+**[16 files changed, +78/-68 lines, 1 pull request merged]**  
+Development and configuration updates were implemented to assist in refining the release process with enhanced settings.
 
-## 📦 plone/meta  
-**[57 files changed, +977/-145 lines, 2 pull requests merged]**  
-A substantial update included a new automation workflow for managing configuration changes across repositories, initiated by Jean-Paul Ladage and Gil Forcada Codinachs.
+## 📦 plone/demo.plone.org
+**[121 files changed, +3971/-1007 lines, 1 pull request merged]**  
+A major overhaul that includes upgrading to the latest version of Plone Aurora, enhancing demo functionalities significantly.
 
-## 📦 plone/aurora  
-**[4437 files changed, +37989/-603606 lines, 48 pull requests merged]**  
-The largest single repository contribution this week, focused on major enhancements and bug fixes aimed at improving the overall experience in Plone Aurora. Notable updates include new features in the grid and listing blocks.
+## 📦 plone/pytest-plone
+**[6 files changed, +10/-10 lines, 1 pull request merged]**  
+Bumped dependencies to keep testing frameworks up to date.
 
-## 📦 plone/plone.github  
-**[7 files changed, +12/-8 lines, 0 pull requests merged]**  
-Jens W. Klein updated documentation, providing clarity on workflow management.
+## 📦 plone/plone.github
+**[5 files changed, +12/-8 lines, 3 direct commits]**  
+Updated README to better reflect project information and links to external resources.
 
----
+## 📦 plone/plone.observability
+**[49 files changed, +1035/-159 lines, 3 pull requests merged]**  
+Improved observability metrics by refining the naming conventions for spans to ensure accurate data collection.
 
-Overall, this week showcases a coordinated effort by the Plone community to enhance functionality, improve performance, and prepare the ecosystem for future developments. The work documented will provide a solid foundation for continued improvements.
+## 📦 plone/plone.base
+**[14 files changed, +98/-11 lines, 3 pull requests merged]**  
+Configuration updates aligned with `plone.meta` were introduced, which contribute to overall system stability and developer experience.
 
-### Contributors  
-- Gil Forcada Codinachs  
-- Maurits van Rees  
-- Jean-Paul Ladage  
-- Viktor Fernandez de Alba  
-- Érico Andrei  
-- Humanaice  
-- Jens W. Klein  
+## 📦 plone/aurora
+**[4257 files changed, +32251/-602328 lines, multiple pull requests merged]**  
+Several enhancements and feature additions were made, including a new rich text widget and better support for content types without blocks.
 
-Automatically generated from 62 active repositories.
+## 📦 plone/container-aurora
+**[8 files changed, +134/-5 lines, 1 pull request merged]**  
+Configured the build process for the container setup, ensuring a more seamless integration with the Plone Aurora stack.
+
+**Contributors’ Summary**:  
+- Gil Forcada Codinachs
+- Jean-Paul Ladage
+- Érico Andrei
+- Victor Fernandez de Alba
+- Matheus Nunes Santana
+- Rob Gietema
+- Alin Voinea
+- iFlameing
+- iRohitSingh
+
+Each contributor has played a critical role in this week’s progress with features, improvements, and fixes across the Plone ecosystem.
+
+Automatically generated from 59 active repositories.

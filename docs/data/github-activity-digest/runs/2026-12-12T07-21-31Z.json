@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-12-12T07:21:31Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-12-05",
+    "end": "2026-12-12"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 435,
+    "active_repos": 59
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "# 📊 WEEKLY SUMMARY\n**2026-12-05 to 2026-12-12**\n\nThis week, the Plone community has made notable advancements across various repositories including critical updates, maintenance work, and feature enhancements. Contributor Gil Forcada Codinachs has been particularly active, focusing on configuration updates across several projects, while Jean-Paul Ladage contributed to improvements in the image handling capabilities.\n\n## 📦 plone/plone.event\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nImplemented configuration updates with `plone.meta`, adding 44 new lines and deleting 30 in this repository’s settings.\n\n## 📦 plone/plone.tiles\n**[18 files changed, +100/-72 lines, 1 pull request merged]**  \nContinued enhancement of tile configurations by updating the integration with `plone.meta`, resulting in more consistent settings across components.\n\n## 📦 plone/plone.app.standardtiles\n**[4 files changed, +4/-4 lines, 1 pull request merged]**  \nMinor updates to configurations aligned with `plone.meta`, ensuring consistent settings across standard tiles.\n\n## 📦 plone/five.intid\n**[24 files changed, +210/-170 lines, 1 pull request merged]**  \nExpanded the configuration framework with `plone.meta`, enhancing the control of internal IDs and their settings.\n\n## 📦 plone/plone.namedfile\n**[18 files changed, +135/-62 lines, 2 pull requests merged]**  \nSignificant updates included fixing image scaling issues to ensure that image metadata is handled more appropriately, improving the overall functionality.\n\n## 📦 plone/plone.scale\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nConfiguration with `plone.meta` was added, with notable changes in file management for better scale handling.\n\n## 📦 plone/plone.schemaeditor\n**[18 files changed, +92/-64 lines, 1 pull request merged]**  \nEnhanced the schema editor capabilities, integrating with `plone.meta` for improved settings management.\n\n## 📦 plone/plone.testing\n**[11 files changed, +34/-25 lines, 1 pull request merged]**  \nFocused on maintenance, including the removal of files that are no longer needed, alongside the integration of updated configurations.\n\n## 📦 plone/plone.formwidget.namedfile\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nUpdates included configuration adjustments, resulting in streamlined functionality for named file form widgets.\n\n## 📦 plone/plone.i18n\n**[18 files changed, +88/-60 lines, 1 pull request merged]**  \nRefined language and localization handling through careful configuration updates aligned with `plone.meta`.\n\n## 📦 plone/Products.PlonePAS\n**[19 files changed, +88/-71 lines, 1 pull request merged]**  \nImplemented critical integration updates to ensure better handling of the Plone authentication and authorization process.\n\n## 📦 plone/plone.releaser\n**[16 files changed, +78/-68 lines, 1 pull request merged]**  \nDevelopment and configuration updates were implemented to assist in refining the release process with enhanced settings.\n\n## 📦 plone/demo.plone.org\n**[121 files changed, +3971/-1007 lines, 1 pull request merged]**  \nA major overhaul that includes upgrading to the latest version of Plone Aurora, enhancing demo functionalities significantly.\n\n## 📦 plone/pytest-plone\n**[6 files changed, +10/-10 lines, 1 pull request merged]**  \nBumped dependencies to keep testing frameworks up to date.\n\n## 📦 plone/plone.github\n**[5 files changed, +12/-8 lines, 3 direct commits]**  \nUpdated README to better reflect project information and links to external resources.\n\n## 📦 plone/plone.observability\n**[49 files changed, +1035/-159 lines, 3 pull requests merged]**  \nImproved observability metrics by refining the naming conventions for spans to ensure accurate data collection.\n\n## 📦 plone/plone.base\n**[14 files changed, +98/-11 lines, 3 pull requests merged]**  \nConfiguration updates aligned with `plone.meta` were introduced, which contribute to overall system stability and developer experience.\n\n## 📦 plone/aurora\n**[4257 files changed, +32251/-602328 lines, multiple pull requests merged]**  \nSeveral enhancements and feature additions were made, including a new rich text widget and better support for content types without blocks.\n\n## 📦 plone/container-aurora\n**[8 files changed, +134/-5 lines, 1 pull request merged]**  \nConfigured the build process for the container setup, ensuring a more seamless integration with the Plone Aurora stack.\n\n**Contributors’ Summary**:  \n- Gil Forcada Codinachs\n- Jean-Paul Ladage\n- Érico Andrei\n- Victor Fernandez de Alba\n- Matheus Nunes Santana\n- Rob Gietema\n- Alin Voinea\n- iFlameing\n- iRohitSingh\n\nEach contributor has played a critical role in this week’s progress with features, improvements, and fixes across the Plone ecosystem.\n\nAutomatically generated from 59 active repositories.",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-12-12T07-21-31Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-12-12T07-21-31Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "48946229511",
+    "run_number": "257",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/48946229511",
+    "sha": "7538d39ac6750419c29f69eeb8bedb1aa494e69c"
+  }
+}
