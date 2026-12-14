@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-12-14T07:33:09Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-12-07",
+    "end": "2026-12-14"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 435,
+    "active_repos": 53
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "# 📊 WEEKLY SUMMARY\n2026-12-07 to 2026-12-14\n\nThis week in the Plone organization saw continued improvements across multiple repositories, with significant contributions primarily from Gil Forcada Codinachs and Jean-Paul Ladage. The focus remained on configuring with `plone.meta` and enhancing various components for stability and functionality.\n\n## 📦 plone/plone.tiles\n[18 files changed, +100/-72 lines, 1 pull request merged]  \nGil Forcada Codinachs delivered configuration changes related to `plone.meta`, including 50 additions and 36 deletions in files. This improves integration and standardization across the tiles repository.\n\n## 📦 plone/plone.app.standardtiles\n[4 files changed, +4/-4 lines, 1 pull request merged]  \nMaurits van Rees worked on refining the configuration with `plone.meta`, ensuring that the app functions seamlessly with updated standards.\n\n## 📦 plone/five.intid\n[24 files changed, +210/-170 lines, 1 pull request merged]  \nGil Forcada Codinachs made notable updates, including a feature to move metadata from `setup.py` to `pyproject.toml`, along with configuration adjustments related to `plone.meta`.\n\n## 📦 plone/plone.namedfile\n[18 files changed, +135/-62 lines, 2 pull requests merged]  \nSignificant contributions by Jean-Paul Ladage included enhancements to image scaling in relation to the original sizes, ensuring better handling of images across files.\n\n## 📦 plone/plone.testing\n[11 files changed, +34/-25 lines, 1 pull request merged]  \nGil Forcada Codinachs made optimizations in configurations aligning with `plone.meta`, contributing to a more robust testing environment.\n\n## 📦 plone/plone.formwidget.autocomplete\n[99 files changed, +269/-261 lines, 1 pull request merged]  \nGil Forcada Codinachs transformed the project to enhance metadata handling, focusing on configurations with `plone.meta` and converting to `pyproject.toml`.\n\n## 📦 plone/plone.folder\n[10 files changed, +30/-36 lines, 1 pull request merged]  \nGil Forcada Codinachs completed the necessary configuration updates with `plone.meta`, enhancing folder management functionalities.\n\n## 📦 plone/plone.behavior\n[18 files changed, +88/-60 lines, 1 pull request merged]  \nGil Forcada Codinachs integrated configuration updates with `plone.meta`, strengthening behavior handling.\n\n## 📦 plone/plone.app.discussion\n[10 files changed, +34/-14 lines, 1 pull request merged]  \nGil Forcada Codinachs improved the configurations related to discussions, aligning with new metadata standards.\n\n## 📦 plone/plone.app.caching\n[30 files changed, +228/-18 lines, 2 pull requests merged]  \nA collaborative effort from Maurits van Rees and others saw improvements in caching rulesets, notably for `sitemap.xml.gz`.\n\n## 📦 plone/plone.memoize\n[8 files changed, +80/-8 lines, 1 pull request merged]  \nJean-Paul Ladage added a new auto-update workflow, enhancing the repository's configurations with `plone.meta`.\n\n## 📦 plone/plone.base\n[14 files changed, +98/-11 lines, 2 pull requests merged]  \nJean-Paul Ladage focused on integrating the latest configurations relating to `plone.meta`, enhancing the foundational components.\n\n## 📦 plone/nick\n[3116 files changed, +108844/-29961 lines, 1 pull request merged]  \nComprehensive updates by Rob Gietema and Victor Fernandez de Alba included resolving relation fields and adding new configurations.\n\n## 📦 plone/plone-client\n[26 files changed, +145/-23 lines, 1 pull request merged]  \nÉrico Andrei enriched the documentation process, ensuring proper guidelines for using new features like the Hermes Agent.\n\n## 📦 plone/repoplone\n[165 files changed, +5208/-3100 lines, 1 pull request merged]  \nÉrico Andrei initiated significant changes to transition components to apps, adding a new structure to the repository.\n\n## 📦 plone/plone-client\n[6 files changed, +10/-5 lines, 1 pull request merged]  \nÉrico Andrei's contribution focused on improvements in user agent integrations, particularly with Hermes.\n\n## 📦 plone/plone.exportimport\n[11 files changed, +261/-30 lines, 1 pull request merged]  \nÉrico Andrei addressed UID issues concerning export/import functionality, enhancing consistency and reliability.\n\n## 📦 plone/plone.observability\n[49 files changed, +1035/-159 lines, 3 pull requests merged]  \nJens W. Klein and Rémi Dubois made notable changes to observability metrics, ensuring accurate metrics tracking across requests.\n\n## 📦 plone/container-nick\n[18 files changed, +15366/-6 lines, 3 pull requests merged]  \nVictor Fernandez de Alba introduced enhancements related to building and versioning, encompassing broad updates throughout the repository.\n\n---\n\nContributions this week showcased a strong commitment to improving the Plone ecosystem, demonstrating ongoing collaboration and proactive adjustments to maintain high standards across multiple components. \n\n### Contributors\n- Gil Forcada Codinachs\n- Maurits van Rees\n- Jean-Paul Ladage\n- Érico Andrei\n- Victor Fernandez de Alba\n- Rob Gietema\n- Rémi Dubois\n\nAutomatically generated from 53 active repositories.",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-12-14T07-33-09Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-12-14T07-33-09Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "49235722911",
+    "run_number": "259",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/49235722911",
+    "sha": "53fbb9e6c48488aebac75ae087998344c3734a29"
+  }
+}
