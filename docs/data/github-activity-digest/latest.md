@@ -1,95 +1,77 @@
 # 📊 WEEKLY SUMMARY
-2026-12-07 to 2026-12-14
+**2026-12-08 to 2026-12-15**
 
-This week in the Plone organization saw continued improvements across multiple repositories, with significant contributions primarily from Gil Forcada Codinachs and Jean-Paul Ladage. The focus remained on configuring with `plone.meta` and enhancing various components for stability and functionality.
+This week in the Plone open-source ecosystem saw substantial activity with notable contributions across several repositories. Various features were enhanced, maintenance work was conducted, and new releases were prepared, reflecting ongoing efforts to improve functionality and usability for users and developers alike.
+
+## 📦 plone/plone.app.multilingual
+**[5 files changed, +14/-6 lines, 0 pull requests merged]**  
+Maurits van Rees updated the repository, preparing for the next development phase with version **10.0.0a3** and finalized the release prep for version **10.0.0a2**.
 
 ## 📦 plone/plone.tiles
-[18 files changed, +100/-72 lines, 1 pull request merged]  
-Gil Forcada Codinachs delivered configuration changes related to `plone.meta`, including 50 additions and 36 deletions in files. This improves integration and standardization across the tiles repository.
+**[18 files changed, +100/-72 lines, 1 pull request merged]**  
+Gil Forcada Codinachs merged a pull request for configuration changes with `plone.meta`, adding 50 new lines and updating 9 files to enhance site tile functionality.
+
+## 📦 plone/plone.app.querystring
+**[10 files changed, +132/-9 lines, 1 pull request merged]**  
+Contributors Maurits van Rees and Peter Mathis implemented significant changes, including a fix for query limitations without a path to the navigation root, which affects how multilingual queries are processed.
 
 ## 📦 plone/plone.app.standardtiles
-[4 files changed, +4/-4 lines, 1 pull request merged]  
-Maurits van Rees worked on refining the configuration with `plone.meta`, ensuring that the app functions seamlessly with updated standards.
-
-## 📦 plone/five.intid
-[24 files changed, +210/-170 lines, 1 pull request merged]  
-Gil Forcada Codinachs made notable updates, including a feature to move metadata from `setup.py` to `pyproject.toml`, along with configuration adjustments related to `plone.meta`.
+**[4 files changed, +4/-4 lines, 1 pull request merged]**  
+Maurits van Rees configured with `plone.meta`, making minor adjustments to tile configurations in line with project goals.
 
 ## 📦 plone/plone.namedfile
-[18 files changed, +135/-62 lines, 2 pull requests merged]  
-Significant contributions by Jean-Paul Ladage included enhancements to image scaling in relation to the original sizes, ensuring better handling of images across files.
+**[24 files changed, +156/-70 lines, 2 pull requests merged]**  
+Gil Forcada Codinachs contributed to image scaling improvements, ensuring that the smallest scale exceeding the original size is retained. This update enhances image handling across the platform.
 
 ## 📦 plone/plone.testing
-[11 files changed, +34/-25 lines, 1 pull request merged]  
-Gil Forcada Codinachs made optimizations in configurations aligning with `plone.meta`, contributing to a more robust testing environment.
+**[11 files changed, +34/-25 lines, 1 pull request merged]**  
+Gil Forcada Codinachs refined test configurations, integrating better setup practices with `plone.meta`.
 
-## 📦 plone/plone.formwidget.autocomplete
-[99 files changed, +269/-261 lines, 1 pull request merged]  
-Gil Forcada Codinachs transformed the project to enhance metadata handling, focusing on configurations with `plone.meta` and converting to `pyproject.toml`.
+## 📦 plone/plone.app.workflow
+**[15 files changed, +233/-36 lines, 1 pull request merged]**  
+Jean-Paul Ladage made extensive updates to improve local role sharing events, significantly enhancing clarity and traceability for content management workflows.
 
-## 📦 plone/plone.folder
-[10 files changed, +30/-36 lines, 1 pull request merged]  
-Gil Forcada Codinachs completed the necessary configuration updates with `plone.meta`, enhancing folder management functionalities.
+## 📦 plone/plone.caching
+**[18 files changed, +88/-60 lines, 1 pull request merged]**  
+Gil Forcada Codinachs worked on caching configurations with `plone.meta`, ensuring better resource handling and performance optimizations.
 
 ## 📦 plone/plone.behavior
-[18 files changed, +88/-60 lines, 1 pull request merged]  
-Gil Forcada Codinachs integrated configuration updates with `plone.meta`, strengthening behavior handling.
-
-## 📦 plone/plone.app.discussion
-[10 files changed, +34/-14 lines, 1 pull request merged]  
-Gil Forcada Codinachs improved the configurations related to discussions, aligning with new metadata standards.
-
-## 📦 plone/plone.app.caching
-[30 files changed, +228/-18 lines, 2 pull requests merged]  
-A collaborative effort from Maurits van Rees and others saw improvements in caching rulesets, notably for `sitemap.xml.gz`.
-
-## 📦 plone/plone.memoize
-[8 files changed, +80/-8 lines, 1 pull request merged]  
-Jean-Paul Ladage added a new auto-update workflow, enhancing the repository's configurations with `plone.meta`.
+**[18 files changed, +88/-60 lines, 1 pull request merged]**  
+Gil Forcada Codinachs added new functionalities related to plone behaviors, including enhancements in configuration management.
 
 ## 📦 plone/plone.base
-[14 files changed, +98/-11 lines, 2 pull requests merged]  
-Jean-Paul Ladage focused on integrating the latest configurations relating to `plone.meta`, enhancing the foundational components.
-
-## 📦 plone/nick
-[3116 files changed, +108844/-29961 lines, 1 pull request merged]  
-Comprehensive updates by Rob Gietema and Victor Fernandez de Alba included resolving relation fields and adding new configurations.
-
-## 📦 plone/plone-client
-[26 files changed, +145/-23 lines, 1 pull request merged]  
-Érico Andrei enriched the documentation process, ensuring proper guidelines for using new features like the Hermes Agent.
+**[18 files changed, +110/-15 lines, 2 pull requests merged]**  
+Contributors reviewed and adjusted the system behavior for handling infinite float values, enhancing the stability of query parsing in the backend.
 
 ## 📦 plone/repoplone
-[165 files changed, +5208/-3100 lines, 1 pull request merged]  
-Érico Andrei initiated significant changes to transition components to apps, adding a new structure to the repository.
+**[165 files changed, +5208/-3100 lines, 1 pull request merged]**  
+Érico Andrei led significant updates to rename components as "apps" and added listing metadata, streamlining app management.
 
-## 📦 plone/plone-client
-[6 files changed, +10/-5 lines, 1 pull request merged]  
-Érico Andrei's contribution focused on improvements in user agent integrations, particularly with Hermes.
+## 📦 plone/plone.github
+**[5 files changed, +12/-8 lines, 0 pull requests merged]**  
+Jens W. Klein updated documentation to reflect current practices and correct outdated references.
+
+## 📦 plone/aurora
+**[3645 files changed, +8228/-599268 lines, 1 pull request merged]**  
+Érico Andrei, alongside collaborators, delivered extensive changes in preparation for upcoming releases, improving the overall structure and performance of Aurora.
 
 ## 📦 plone/plone.exportimport
-[11 files changed, +261/-30 lines, 1 pull request merged]  
-Érico Andrei addressed UID issues concerning export/import functionality, enhancing consistency and reliability.
-
-## 📦 plone/plone.observability
-[49 files changed, +1035/-159 lines, 3 pull requests merged]  
-Jens W. Klein and Rémi Dubois made notable changes to observability metrics, ensuring accurate metrics tracking across requests.
-
-## 📦 plone/container-nick
-[18 files changed, +15366/-6 lines, 3 pull requests merged]  
-Victor Fernandez de Alba introduced enhancements related to building and versioning, encompassing broad updates throughout the repository.
+**[16 files changed, +275/-34 lines, 1 pull request merged]**  
+Érico Andrei introduced improvements in export practices related to UID management for content in language-independent folders.
 
 ---
 
-Contributions this week showcased a strong commitment to improving the Plone ecosystem, demonstrating ongoing collaboration and proactive adjustments to maintain high standards across multiple components. 
+This week's developments underline the vibrant and proactive nature of the Plone ecosystem, as contributors deliver enhancements, fix bugs, and ensure the platform stays robust and performance-oriented.
 
-### Contributors
-- Gil Forcada Codinachs
-- Maurits van Rees
-- Jean-Paul Ladage
-- Érico Andrei
-- Victor Fernandez de Alba
-- Rob Gietema
-- Rémi Dubois
+### Contributors:
+- Maurits van Rees (@mauritsvanrees)
+- Gil Forcada Codinachs (@gforcada)
+- Peter Mathis (@petschki)
+- Jean-Paul Ladage (@jladage)
+- Érico Andrei (@ericof)
+- Jens W. Klein (@jensens)
+- Victor Fernandez de Alba (@sneridagh)
+- Rob Gietema (@robgietema)
+- All other contributors from the repositories.
 
-Automatically generated from 53 active repositories.
+Automatically generated from **54** active repositories.
