@@ -1,7 +1,7 @@
 ---
 title: "Plone issue list — Level: Complex"
 permalink: "/issues/lvl-complex/"
-generated_at: "2026-12-17T17:05:07Z"
+generated_at: "2026-12-17T18:06:01Z"
 organization: "plone"
 issue_count: 52
 required_labels:
@@ -10,7 +10,7 @@ required_labels:
 
 # Plone issue list — Level: Complex
 
-Generated: `2026-12-17T17:05:07Z`  
+Generated: `2026-12-17T18:06:01Z`  
 Organization: `plone`  
 Required label: `43 lvl: complex`  
 Issue count: `52`
@@ -19,7 +19,7 @@ Sorted by last updated date, newest first.
 
 | Updated | Repository | Issue | Author | Labels |
 | --- | --- | --- | --- | --- |
-| 2026-12-17 16:30 UTC | `plone/Products.CMFPlone` | [#4273 PLIP: Make Products.CMFEditions a Core Add-on](https://github.com/plone/Products.CMFPlone/issues/4273) | `jensens` | `03 type: feature (plip)`, `43 lvl: complex`, `52 target: minor`, `99 tag:backend` |
+| 2026-12-17 17:19 UTC | `plone/Products.CMFPlone` | [#4273 PLIP: Make Products.CMFEditions a Core Add-on](https://github.com/plone/Products.CMFPlone/issues/4273) | `jensens` | `03 type: feature (plip)`, `43 lvl: complex`, `52 target: minor`, `99 tag:backend` |
 | 2026-12-05 08:06 UTC | `plone/volto` | [#2061 Copy&Paste feature overlaps with DX Layout restrictions](https://github.com/plone/volto/issues/2061) | `avoinea` | `02 type: regression`, `21 status: confirmed`, `43 lvl: complex`, `61 scope: editor` |
 | 2026-11-26 15:07 UTC | `plone/helm-charts` | [#46 Plone's recommended VCL as default, with purging from Plone](https://github.com/plone/helm-charts/issues/46) | `ericof` | `03 type: feature (plip)`, `12 prio: high`, `43 lvl: complex`, `52 target: minor` |
 | 2026-11-26 15:06 UTC | `plone/helm-charts` | [#48 Backup values for CloudNativePG, and a tested restore guide](https://github.com/plone/helm-charts/issues/48) | `ericof` | `03 type: feature (plip)`, `11 prio: blocker`, `33 needs: docs`, `43 lvl: complex` |
