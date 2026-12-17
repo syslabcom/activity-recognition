@@ -1,33 +1,33 @@
 {
   "version": 1,
   "status": "success",
-  "generated_at": "2026-04-09T11:34:27Z",
+  "generated_at": "2026-12-17T14:05:50Z",
   "source_issue": {
     "id": 3922927900,
     "number": 4273,
     "title": "PLIP: Make Products.CMFEditions a Core Add-on",
     "html_url": "https://github.com/plone/Products.CMFPlone/issues/4273",
     "repository_full_name": "plone/Products.CMFPlone",
-    "updated_at": "2026-02-14T00:25:37Z",
+    "updated_at": "2026-12-17T14:04:30Z",
     "labels": [
       "03 type: feature (plip)",
       "43 lvl: complex",
       "52 target: minor",
       "99 tag:backend"
     ],
-    "comments": 4
+    "comments": 5
   },
   "ai": {
     "provider": "openai",
     "model": "gpt-4o-mini"
   },
-  "summary_markdown": "```markdown\n## What this issue is about\nThis issue discusses a proposal to move **Products.CMFEditions** from being a core dependency of **Products.CMFPlone** to a core add-on. Currently, every Plone site has it active, which adds overhead even when versioning is not used. The proposal aims to allow sites that don't need versioning to exclude it without losing functionality.\n\n## What needs to be done\nTo achieve this, several code changes are required in various packages. Important tasks include:\n- Removing hard dependencies on **Products.CMFEditions** from **Products.CMFPlone**.\n- Implementing conditional imports and fallback mechanisms to ensure functionality without errors if **CMFEditions** is absent.\n- Updating tests to skip assertions that assume **CMFEditions** is installed.\n\n## Helpful background\nThere's a concern about performance overhead due to **CMFEditions**, especially regarding object creation time. While there's some ambiguity in comments about the exact impact of versioning on all content types, tests and benchmarks hint at significant performance implications for sites using versioning.\n\n## Good first steps\n1. **Review the PLIP documentation** to understand the process for contributing changes to Plone.\n2. Familiarize yourself with the **Products.CMFPlone** repository structure and where dependencies are declared.\n3. Start by making small changes, such as modifying dependencies and implementing conditional import patterns.\n4. Join the discussion to clarify any uncertainties and seek guidance from the community.\n```",
+  "summary_markdown": "```markdown\n## What this issue is about\nThis issue proposes moving `Products.CMFEditions` from a hard dependency of Plone to an optional core add-on. This change aims to reduce performance overhead for sites that don't utilize versioning, as `CMFEditions` adds significant processing during content modifications even when not needed.\n\n## What needs to be done\n1. Remove `Products.CMFEditions` as a required dependency in `Products.CMFPlone`.\n2. Structure the code to handle the optional nature of `CMFEditions` while ensuring existing sites continue to work.\n3. Implement conditional imports and update related tools and tests to adapt to this change.\n\n## Helpful background\nCurrently, whenever content is added or modified, `CMFEditions` triggers versioning, which can slow down performance significantly. The proposal has gathered mixed opinions and requires more exploration to clarify its impact on existing features.\n\n## Good first steps\n1. Familiarize yourself with the [PLIP contributing guidelines](https://6.docs.plone.org/contributing/core/plips.html).\n2. Review existing code in `Products.CMFPlone` to identify where `CMFEditions` is integrated.\n3. Start by writing tests that can validate changes, focusing on how the removal of the dependency affects existing functionalities.\n4. Engage with the discussion by asking questions on any unclear points or implementation details.\n```",
   "workflow": {
     "repository": "syslabcom/activity-recognition",
-    "run_id": "24187949813",
-    "run_number": "49",
+    "run_id": "50071224096",
+    "run_number": "5362",
     "attempt": "1",
-    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/24187949813",
-    "sha": "a677a65533a97837746ba09b6941207dd90391a4"
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/50071224096",
+    "sha": "5e08d7d616fa1b25545c461f867b09b0106c00f3"
   }
 }
