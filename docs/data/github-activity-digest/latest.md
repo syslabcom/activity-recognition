@@ -1,97 +1,68 @@
-# 📊 WEEKLY SUMMARY
-**2026-12-09 to 2026-12-16**
+📊 WEEKLY SUMMARY  
+2026-12-10 to 2026-12-17
 
-This week in the Plone organization saw ongoing development across various repositories, with significant contributions focused on improvements, releases, and maintenance work. Key updates included security enhancements, dependency updates, and preparations for new releases.
+This week in the Plone organization saw significant progress across multiple repositories, focusing on enhancements, bug fixes, and infrastructure improvements. Notably, improvements related to testing and documentation were highlighted, as well as updates to various components to support the latest Python versions.
 
-## 📦 plone/plone.app.event
-**[19 files changed, +1035/-142 lines, 0 pull requests merged]**  
-Prepared for the 6.0.2 release and moved back to development mode for version 6.0.3. Added security measures for iCal URL imports to connect only to public IP addresses, and updated related documentation.
+📦 plone/plone.app.event  
+[66 files changed, +1321/-274 lines, 6 pull requests merged]  
+Key changes include resolving issues with the `test_chunked_too_large` test on Linux, updated configuration for Read the Docs to skip builds due to long-standing failures, and enhancements in documentation for improved clarity.
 
-## 📦 plone/plone.app.multilingual
-**[5 files changed, +14/-6 lines, 0 pull requests merged]**  
-Transitioned to development for version 10.0.0a3, and prepared for release 10.0.0a2.
+📦 plone/plone.app.multilingual  
+[5 files changed, +14/-6 lines, 0 pull requests merged]  
+The repository saw preparations for the upcoming release, adding necessary files and updating documentation.
 
-## 📦 plone/plone.tiles
-**[32 files changed, +383/-109 lines, 1 pull request merged]**  
-Merged a pull request to configure with `plone.meta` and update the text matrix. Worked on compatibility with Plone 6.2 and dropped support for Python 3.8.
+📦 plone/plone.tiles  
+[32 files changed, +383/-109 lines, 1 pull request merged]  
+The major contribution included changes to configuration with `plone.meta`, adjusting the test matrix, improving compatibility, and upgrading the text matrix for better performance.
 
-## 📦 plone/plone.app.querystring
-**[10 files changed, +132/-9 lines, 1 pull request merged]**  
-Merged a pull request to limit queries without a path to the navigation root, resolving issues with language folders.
+📦 plone/plone.app.querystring  
+[10 files changed, +132/-9 lines, 1 pull request merged]  
+Enhancements were made to how queries are managed behind virtual hosts, specifically ensuring navigation path queries respect the designated navigation root.
 
-## 📦 plone/plone.app.standardtiles
-**[25 files changed, +1641/-108 lines, 0 pull requests merged]**  
-Back to development and prepared for the 4.0.2 release, significantly enhancing the codebase with various new features.
+📦 plone/plone.app.portlets  
+[14 files changed, +118/-51 lines, 3 pull requests merged]  
+This repository focused on updating the test for Linux environments and enhancing compatibility with the latest platform specifications.
 
-## 📦 plone/plone.namedfile
-**[16 files changed, +126/-56 lines, 1 pull request merged]**  
-Merged a pull request implementing a fix in image scales to retain the smallest scale that is wider than the original image.
+📦 plone/Products.CMFPlone  
+[28 files changed, +498/-62 lines, 4 pull requests merged]  
+Multiple updates to improve the CSRF protection tests under the latest AccessControl versions and various improvements for user management functionalities were introduced.
 
-## 📦 plone/plone.app.z3cform
-**[17 files changed, +209/-12 lines, 1 pull request merged]**  
-Merged a fix for the content browser's start path when not in a content context, improving usability.
+📦 plone/plone.app.caching  
+[7 files changed, +17/-7 lines, 0 pull requests merged]  
+Updates included preparations for a new release, focusing on maintaining cache coherence and performance improvements.
 
-## 📦 plone/plone.portlets
-**[11 files changed, +572/-48 lines, 0 pull requests merged]**  
-Released and moved back to development for version 5.0.0a4.
+📦 plone/Products.CMFDiffTool  
+[18 files changed, +270/-23 lines, 0 pull requests merged]  
+The repository made significant improvements in permission checks and handling of diff values in method calls.
 
-## 📦 plone/plone.app.content
-**[6 files changed, +20/-7 lines, 0 pull requests merged]**  
-Prepared for the release 6.0.0, ensuring ongoing content management improvements.
+📦 plone/repoplone  
+[241 files changed, +8386/-3426 lines, 2 pull requests merged]  
+A major restructuring to support efficient build processes and improve documentation for using RepoPlone across different workflows and components.
 
-## 📦 plone/container-historical
-**[78 files changed, +3252/-264 lines, 1 pull request merged]**  
-Merged a request to fix build issues for Plone 4.3 to 5.1 images using a hotfix add-on.
+📦 plone/plone.staticresources  
+[273 files changed, +485/-524 lines, 2 pull requests merged]  
+Key updates included a heads-up on significant changes in the Mockup version used, including security enhancements and improved responsiveness.
 
-## 📦 plone/plone.releaser
-**[20 files changed, +90/-72 lines, 1 pull request merged]**  
-Merged configuration changes aligning with `plone.meta`, facilitating smoother release processes.
+📦 plone/plone.org  
+[60 files changed, +1058/-266 lines, 3 pull requests merged]  
+Released version updates focused on enhancing backend support for the latest Plone version while refining documentation for the developer experience.
 
-## 📦 plone/demo.plone.org
-**[139 files changed, +3752/-678 lines, 3 pull requests merged]**  
-Focused on updating demo backends to Plone 6.2.4 and enhancing visuals across various demo sites.
+📦 plone/demo.plone.org  
+[139 files changed, +3752/-678 lines, 3 pull requests merged]  
+The demo site was updated to showcase the latest features of Plone 6.2.4 across multiple backend implementations.
 
-## 📦 plone/plone.org
-**[60 files changed, +1058/-266 lines, 3 pull requests merged]**  
-Updated to Plone 6.0.16 and Node.js 24, consolidating backend version management.
+📦 plone/2025.ploneconf.org  
+[52 files changed, +28189/-34482 lines, 3 pull requests merged]  
+Substantial updates to integrate the latest Plone features and optimize demo configurations.
 
-## 📦 plone/plone.staticresources
-**[273 files changed, +485/-524 lines, 2 pull requests merged]**  
-Updated mockup and streamlined build processes for better performance with Plone 6.2.
+📦 plone/plone.volto  
+[5 files changed, +11/-5 lines, 0 pull requests merged]  
+Preps for the next release with essential updates, ensuring compatibility across environments.
 
-## 📦 plone/plone.patternslib
-**[26 files changed, +286/-178 lines, 1 pull request merged]**  
-Merged a configuration update aligning with `plone.meta` standards, enhancing overall structure.
+📦 plone/container-historical  
+[78 files changed, +3252/-264 lines, 2 pull requests merged]  
+Focused on adapting hotfixes for legacy Plone versions within the container ecosystem.
 
-## 📦 plone/volto
-**[49 files changed, +1290/-262 lines, 0 pull requests merged]**  
-Focused on performance improvements and updates to dependencies to support newer features.
-
-## 📦 plone/mr.roboto
-**[42 files changed, +217/-95 lines, 1 pull request merged]**  
-Merged enhancements to improve compatibility with Git workflows, allowing retry logic for repository updates.
-
-## 📦 plone/container-nick
-**[12 files changed, +10244/-4 lines, 2 pull requests merged]**  
-Released new images for version 3.1.3 and 3.1.4, streamlining functionality for Plone backend.
-
-## 📦 plone/external.packages
-**[Unknown changes]**  
-Ongoing work in various external packages to boost functionality and stability.
-
-## Contributors
-- **Maurits van Rees** (mauritsvanrees)
-- **Maurits van Rees** (mauritsvanrees)
-- **Peter Mathis** (petschki)
-- **Gil Forcada Codinachs** (gforcada)
-- **David Glick** (davisagli)
-- **Jean-Paul Ladage** (jladage)
-- **Érico Andrei** (ericof)
-- **Victor Fernandez de Alba** (sneridagh)
-- **Alin Voinea** (avoinea)
-- **Rob Gietema** (robgietema)
-- **Ion Lizarazu** (ionlizarazu)
-- **Nilesh Gulia** (nileshgulia1)
-- **Jens W. Klein** (jensens)
+Contributors this week included notable community members like Maurits van Rees (mauritsvanrees), Peter Mathis (petschki), David Glick (davisagli), Jean-Paul Ladage (jladage), and Érico Andrei (ericof), among others, demonstrating a strong collaborative effort across the Plone ecosystem.
 
 Automatically generated from 53 active repositories.
