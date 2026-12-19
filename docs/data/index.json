@@ -1,17 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T07:20:38Z",
+  "generated_at": "2026-12-19T07:17:07Z",
   "tasks": [
     {
       "slug": "github-activity-digest",
       "title": "GitHub Activity Digest",
       "latest": {
         "status": "success",
-        "generated_at": "2026-12-18T07:20:38Z",
+        "generated_at": "2026-12-19T07:17:07Z",
         "json_path": "data/github-activity-digest/latest.json",
         "markdown_path": "data/github-activity-digest/latest.md"
       },
       "runs": [
+        {
+          "status": "success",
+          "generated_at": "2026-12-19T07:17:07Z",
+          "period": {
+            "days": 7,
+            "start": "2026-12-12",
+            "end": "2026-12-19"
+          },
+          "counts": {
+            "repos_processed": 435,
+            "active_repos": 52
+          },
+          "json_path": "data/github-activity-digest/runs/2026-12-19T07-17-07Z.json",
+          "markdown_path": "data/github-activity-digest/runs/2026-12-19T07-17-07Z.md",
+          "workflow_url": "https://github.com/syslabcom/activity-recognition/actions/runs/50458653661",
+          "summary_excerpt": "# 📊 WEEKLY SUMMARY 2026-12-12 to 2026-12-19 This week in the Plone organization, we saw a focused effort primarily led by Maurits van Rees and Érico Andrei, with various enhanceme…"
+        },
         {
           "status": "success",
           "generated_at": "2026-12-18T07:20:38Z",
