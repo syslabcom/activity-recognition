@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": {
+    "slug": "github-activity-digest",
+    "title": "GitHub Activity Digest"
+  },
+  "status": "success",
+  "generated_at": "2026-12-20T07:18:28Z",
+  "message": null,
+  "period": {
+    "days": 7,
+    "start": "2026-12-13",
+    "end": "2026-12-20"
+  },
+  "source": {
+    "repository": "syslabcom/github-activity-digest",
+    "action_ref": null,
+    "config_path": "digest/config.json",
+    "mode": "organization",
+    "organization": "plone",
+    "user": "pilz",
+    "topics": [],
+    "repositories": []
+  },
+  "filters": {
+    "exclude_repos": [],
+    "include_repos": [],
+    "only_public": false,
+    "only_private": false,
+    "max_repos": 500
+  },
+  "counts": {
+    "repos_processed": 435,
+    "active_repos": 51
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "language": "English",
+    "prompt_template": "prompt-template-activity-recognition.txt"
+  },
+  "summary": "# 📊 WEEKLY SUMMARY\n**2026-12-13 to 2026-12-20**\n\nThis week in the Plone organization saw significant contributions focused on maintaining and upgrading existing modules, addressing bugs, and preparing for upcoming releases. A substantial amount of work was also dedicated to enhancing documentation and improving CI processes, ensuring the sustainability of our ecosystem.\n\n---\n\n## 📦 plone/plone.app.event\n**76 files changed, +1407/-284 lines, 5 pull requests merged**  \nKey updates included enhancements to the configuration with `plone.meta` and improvements to testing scripts, specifically addressing test failures on Linux environments. Notably, a configuration that permits skipping builds on Read the Docs has been integrated.\n\n## 📦 plone/plone.app.multilingual\n**5 files changed, +14/-6 lines, 0 pull requests merged**  \nThis repository saw preparations for the release of version 10.0.0a2, alongside development for version 10.0.0a3, continuing to focus on multilingual support in Plone.\n\n## 📦 plone/plone.tiles\n**32 files changed, +383/-109 lines, 1 pull request merged**  \nUpdates included enhancements to the text matrix and improvements in compatibility with Python 3.11+. These changes are intended to support more seamless interactions with newer Plone versions.\n\n## 📦 plone/plone.app.standardtiles\n**25 files changed, +1491/-105 lines, 1 pull request merged**  \nA significant amount of maintenance was performed, with updates made to ensure better performance of standard tiles within Plone.\n\n## 📦 plone/plone.app.querystring\n**10 files changed, +132/-9 lines, 1 pull request merged**  \nSignificant bug fixes were introduced, enhancing query handling for complex site structures, which will help resolve issues identified in previous versions.\n\n## 📦 plone/plone.app.content\n**6 files changed, +20/-7 lines, 0 pull requests merged**  \nPreparations for release 6.0.0 included consolidating development efforts, aiming for tighter integration with existing Plone functionality.\n\n## 📦 plone/plone.portlets\n**13 files changed, +596/-56 lines, 1 pull request merged**  \nImprovements to portlet functionality were made, with a focus on optimizing loading times and interactions with other Plone components.\n\n## 📦 plone/plone.protect\n**8 files changed, +72/-13 lines, 0 pull requests merged**  \nWork focused on security aspects, reinforcing how the system protects against potential threats during content manipulation.\n\n## 📦 plone/plone.app.layout\n**6 files changed, +19/-6 lines, 0 pull requests merged**  \nInvestigations were made towards optimizing navigation structures, enhancing user experience across the platform.\n\n## 📦 plone/plone.namedfile\n**6 files changed, +21/-8 lines, 0 pull requests merged**  \nContinued improvements on named file handling were implemented to streamline file operations in various Plone environments.\n\n## 📦 plone/plone.app.caching\n**7 files changed, +17/-7 lines, 0 pull requests merged**  \nAdjustments aimed at improving the caching mechanism were made, focusing on enhancing performance and reducing overhead.\n\n## 📦 plone/plone.app.workflow\n**15 files changed, +233/-36 lines, 1 pull request merged**  \nEvents related to local roles in workflow management were enhanced, ensuring they correctly notify all relevant changes, improving overall functionality.\n\n## 📦 plone/Products.CMFPlone\n**24 files changed, +476/-58 lines, 4 pull requests merged**  \nImportant updates were made to the handling of CSRF protection, alongside general improvements to user folder methodologies that bolster security.\n\n## 📦 plone/documentation\n**2 files changed, +2/-2 lines, 1 pull request merged**  \nDocumentation updates focused on aligning Python version support with the latest Plone releases, ensuring that developers have the most accurate information.\n\n## 📦 plone/plone.releaser\n**4 files changed, +12/-4 lines, 0 pull requests merged**  \nPreparation for upcoming releases continued, maintaining a focus on ensuring the release process is smooth and efficient.\n\n## 📦 plone/plone.org\n**60 files changed, +1058/-266 lines, 3 pull requests merged**  \nA major update was made to synchronize backend configurations with recent Plone releases, ensuring consistency across deployments.\n\n## 📦 plone/mockup\n**7 files changed, +1008/-1037 lines, 3 pull requests merged**  \nThe repository underwent numerous dependency updates, which aim to address security vulnerabilities and improve platform performance.\n\n## 📦 plone/zodbverify\n**12 files changed, +546/-9 lines, 2 pull requests merged**  \nNew functionalities aimed at identifying issues with non-persistent records within ZODB were introduced, reinforcing data integrity.\n\n## 📦 plone/plone-client\n**59 files changed, +1289/-61 lines, 2 pull requests merged**  \nEnhancements were made to support multi-workflow operations, coupled with additional documentation aimed at improving usability for developers.\n\n---\n\nIn summary, this week presented a robust display of ongoing work across the various components of the Plone ecosystem, ensuring progress is maintained toward upcoming releases and improvements to current functionalities.\n\n### Contributors\n- **Maurits van Rees** (mauritsvanrees)\n- **David Glick** (davisagli)\n- **Mauro Amico** (mamico)\n- **Érico Andrei** (ericof)\n- **Peter Mathis** (petschki)\n- **Jean-Paul Ladage** (jladage)\n- **Victor Fernandez de Alba** (sneridagh)\n- **Kunal Kumar** (kunalKumar-13)\n- **Fred van Dijk** (fredvd)\n- **iFlameing** (iFlameing)\n- **iRohitSingh** (iRohitSingh)\n- **Remi Dubois** (remdub)\n- **Jens W. Klein** (jensens)\n- **Upptime Bot** (upptime-bot)\n- **dependabot** (dependabot[bot])\n- **Ion Lizarazu** (ionlizarazu)\n\nAutomatically generated from 51 active repositories.",
+  "artifacts": {
+    "latest_json_path": "data/github-activity-digest/latest.json",
+    "latest_markdown_path": "data/github-activity-digest/latest.md",
+    "run_json_path": "data/github-activity-digest/runs/2026-12-20T07-18-28Z.json",
+    "run_markdown_path": "data/github-activity-digest/runs/2026-12-20T07-18-28Z.md"
+  },
+  "workflow": {
+    "repository": "syslabcom/activity-recognition",
+    "run_id": "50595402215",
+    "run_number": "265",
+    "attempt": "1",
+    "url": "https://github.com/syslabcom/activity-recognition/actions/runs/50595402215",
+    "sha": "cee84108eedab0bfc5b90a10d9cb236f23d412c6"
+  }
+}

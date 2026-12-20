@@ -1,17 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T07:17:07Z",
+  "generated_at": "2026-12-20T07:18:28Z",
   "tasks": [
     {
       "slug": "github-activity-digest",
       "title": "GitHub Activity Digest",
       "latest": {
         "status": "success",
-        "generated_at": "2026-12-19T07:17:07Z",
+        "generated_at": "2026-12-20T07:18:28Z",
         "json_path": "data/github-activity-digest/latest.json",
         "markdown_path": "data/github-activity-digest/latest.md"
       },
       "runs": [
+        {
+          "status": "success",
+          "generated_at": "2026-12-20T07:18:28Z",
+          "period": {
+            "days": 7,
+            "start": "2026-12-13",
+            "end": "2026-12-20"
+          },
+          "counts": {
+            "repos_processed": 435,
+            "active_repos": 51
+          },
+          "json_path": "data/github-activity-digest/runs/2026-12-20T07-18-28Z.json",
+          "markdown_path": "data/github-activity-digest/runs/2026-12-20T07-18-28Z.md",
+          "workflow_url": "https://github.com/syslabcom/activity-recognition/actions/runs/50595402215",
+          "summary_excerpt": "# 📊 WEEKLY SUMMARY **2026-12-13 to 2026-12-20** This week in the Plone organization saw significant contributions focused on maintaining and upgrading existing modules, addressing…"
+        },
         {
           "status": "success",
           "generated_at": "2026-12-19T07:17:07Z",
