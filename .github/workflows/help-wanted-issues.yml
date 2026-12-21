@@ -1,9 +1,9 @@
 name: Publish labeled issue lists
 
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: '0 * * * *'
+#on:
+#  workflow_dispatch:
+#  schedule:
+#    - cron: '0 * * * *'
 
 permissions:
   contents: write
