@@ -1,9 +1,9 @@
 name: Publish GitHub Activity Digest
 
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: '13 7 * * *'
+# on:
+#  workflow_dispatch:
+#  schedule:
+#    - cron: '13 7 * * *'
 
 permissions:
   contents: write
